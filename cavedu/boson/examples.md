@@ -31,10 +31,10 @@ description: 本篇透過實際案例，來學習如何使用 micro:bit與 LinkI
 ### 輸出模組
 
 * [o2LED燈模組](introduction/output-modules/led-module.md)
-* [o5蜂鳴器模組](https://cavedu.gitbook.io/cavedu/boson/boson_intro/output_modules/buzzer_module)
+* [o5蜂鳴器模組](introduction/output-modules/buzzer-module.md)
 * [o6風扇模組](introduction/output-modules/fan-module.md)
 * [o7錄音機模組/喇叭](introduction/output-modules/voice-recorder-module.md)
-* [o9馬達模組](https://cavedu.gitbook.io/cavedu/boson/boson_intro/output_modules/motor_controller_module)
+* [o9馬達模組](introduction/output-modules/motor-controller-module.md)
 * [o10伺服機模組](introduction/output-modules/servo-module-with-servo.md)
 * [七彩燈條](introduction/output-modules/rgb-led-string.md)
 
@@ -51,8 +51,8 @@ description: 本篇透過實際案例，來學習如何使用 micro:bit與 LinkI
 ### 輸出模組
 
 * [o2LED燈模組](introduction/output-modules/led-module.md)
-* [o5蜂鳴器模組](https://cavedu.gitbook.io/cavedu/boson/boson_intro/output_modules/buzzer_module)
+* [o5蜂鳴器模組](introduction/output-modules/buzzer-module.md)
 * [o6風扇模組](introduction/output-modules/fan-module.md)
 * [o7錄音機模組/喇叭](introduction/output-modules/voice-recorder-module.md)
-* [o9馬達模組](https://cavedu.gitbook.io/cavedu/boson/boson_intro/output_modules/motor_controller_module)
+* [o9馬達模組](introduction/output-modules/motor-controller-module.md)
 * [o10伺服機模組](introduction/output-modules/servo-module-with-servo.md)

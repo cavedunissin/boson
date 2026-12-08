@@ -151,7 +151,7 @@ pin（腳位）: 要寫入的 Arduino 腳位（pin）。
 tone(pin, value);
 ```
 
-[https://cavedu.gitbook.io/cavedu/hangeekduino/samplecode/output\_module/buzzer](https://cavedu.gitbook.io/cavedu/hangeekduino/samplecode/output_module/buzzer)
+[蜂鳴器模組教學](examples/output-modules/buzzer.md)
 
 **PWM用法**
 
