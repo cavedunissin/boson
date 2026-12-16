@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — 機械手臂操作實驗
 - [Modern Robotics (Northwestern University)](https://hades.mech.northwestern.edu/index.php/Modern_Robotics)
 - [Robotics Toolbox for Python](https://github.com/petercorke/robotics-toolbox-python)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `開源機械臂` | [SO-101 MuJoCo 動力學](so101.md) | 熟悉單臂控制後，挑戰雙臂交接 (Bi-SO-101) 或第一人稱 XLeRobot。 |
+| `手勢控制` | [MediaPipe 手勢遙操作](hand.md) | 直接用 Webcam 手勢操控 16-DOF Allegro 靈巧手或 XLeRobot 雙臂！ |
+| `工業與協作` | [工業手臂工作室 (UR10e/KUKA/FR3)](industrial_arms.md) | 匯入自己的物件到 NVIDIA 5-Step SimReady 管線，打造物理可抓取資產。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

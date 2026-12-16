@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — 合成資料工廠
 - [NVIDIA Omniverse Replicator](https://docs.omniverse.nvidia.com/extensions/latest/ext_replicator.html)
 - [COCO Dataset Format](https://cocodataset.org/#format-data)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `SimReady 標準` | [NVIDIA 5-Step SimReady 管線](simready_pipeline.md) | 把校準好的資產放進 LeIsaac 策略評估或 XLeRobot 居家場景測試抓取！ |
+| `策略評估` | [LeRobot EnvHub × NVIDIA LeIsaac](leisaac.md) | 到 XLeRobot 第一人稱實驗室親自遙操作，或用 World Models 預演失敗案例。 |
+| `示範採集` | [UMI 手持夾爪資料蒐集](umi.md) | 將採集到的示範資料帶入 Skild S1 In-Context Learning 或 LeIsaac 評估策略。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

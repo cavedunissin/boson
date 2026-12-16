@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — 人形機器人實驗
 - [MuJoCo Menagerie Humanoid Models](https://github.com/google-deepmind/mujoco_menagerie)
 - [Pinocchio Rigid Body Dynamics](https://github.com/stack-of-tasks/pinocchio)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `人形控制` | [世界級人形展示館 (G1/Apollo/H1)](humanoid_arena.md) | 從全身控制進階到 Gemini Robotics 具身推理與 VLA 視覺語言動作。 |
+| `雙足機器人` | [Pollen MicroDuck 雙足模擬器](microduck.md) | 前往 256 隻小鴨 GPU 平行 RL 牆，親眼看小鴨如何學會走路與 Reward Hacking！ |
+| `四足機器人` | [Unitree Go2 步態與抗推擠](quadruped.md) | 到 Gemini Robotics 展示廳用自然語言指揮 Go2 繞過三角錐與低姿態穿越。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

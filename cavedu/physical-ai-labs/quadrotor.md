@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — 3D 四軸無人機風場抗干擾與穿環競�
 - [UZH RPG Flightmare](https://github.com/uzh-rpg/flightmare)
 - [Crazyswarm2 / Crazyflie](https://imrclab.github.io/crazyswarm2/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `PD 定高` | [無人機飛行實驗](drone.md) | 完成 PD 調參後挑戰 3D 四軸無人機風場抗干擾與穿環競速。 |
+| `多代理協作` | [群體智慧多代理避讓](fleet.md) | 延伸到 AI 智慧工廠排程，比較多機台動態派工與交通壅塞控制。 |
+| `自主導航` | [SLAM 建圖探索](slam.md) | 取得環境地圖後，試試用群體智慧 (Fleet) 讓多台機器人同時避讓穿梭。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

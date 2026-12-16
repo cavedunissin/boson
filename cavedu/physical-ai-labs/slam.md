@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — SLAM 建圖探索
 - [NVIDIA Isaac ROS nvblox](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_nvblox)
 - [Probabilistic Robotics (Thrun, Burgard, Fox)](http://www.probabilistic-robotics.org/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `多代理協作` | [群體智慧多代理避讓](fleet.md) | 延伸到 AI 智慧工廠排程，比較多機台動態派工與交通壅塞控制。 |
+| `路徑追蹤` | [自主駕駛實驗](drive.md) | 比較純追蹤控制後，進階到 SLAM 建圖或 World Models 障礙閃避。 |
+| `幾何控制` | [3D 四軸無人機穿環競速](quadrotor.md) | 比較群體智慧多機避讓，或進階到 SLAM 建圖探索未知障礙空間。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

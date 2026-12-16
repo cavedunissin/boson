@@ -51,3 +51,15 @@ CAVEDU Physical AI Playground — Pollen MicroDuck 官方 3D 雙足模擬器
 - [Open Duck Mini Official Repo](https://github.com/apirrone/Open_Duck_Mini)
 - [MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `平行強化學習` | [256 隻小鴨 GPU 平行 RL 牆](parallel_rl.md) | 到 Pollen MicroDuck 單機模擬器用鍵盤 WASD 親自測試抗干擾恢復！ |
+| `開麥互動` | [4 機器人節拍派對 (SO-101/Go2/MicroDuck)](beat_party.md) | 點進單一機種專屬實驗室（SO-101 / MicroDuck / Go2 / Allegro）深入調參。 |
+| `具身 VLM` | [Gemini Robotics 具身推理展示廳](gemini.md) | 對比 Meta V-JEPA 2 × NVIDIA Cosmos 世界模型與 Skild S1 少樣本適應！ |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

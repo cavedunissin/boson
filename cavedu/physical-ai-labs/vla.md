@@ -44,3 +44,15 @@ CAVEDU Physical AI Playground — VLA 視覺語言動作實驗室
 - [OpenVLA Official Repository](https://github.com/openvla/openvla)
 - [Physical Intelligence OpenPI](https://github.com/Physical-Intelligence/openpi)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `具身 VLM` | [Gemini Robotics 具身推理展示廳](gemini.md) | 對比 Meta V-JEPA 2 × NVIDIA Cosmos 世界模型與 Skild S1 少樣本適應！ |
+| `少樣本適應` | [Skild S1 少樣本 In-Context Learning](incontext.md) | 將情境示範與 UMI 手持採集、VLA 動作區塊結合，比較跨任務遷移能力。 |
+| `物理世界模型` | [World Models (V-JEPA 2 × Cosmos)](world_models.md) | 拖放障礙物測試 3 條平行宇宙後，到 Gemini Robotics 展示廳看多機規劃。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

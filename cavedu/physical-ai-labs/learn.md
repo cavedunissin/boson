@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — 機器人學習競技場
 - [Sutton & Barto: Reinforcement Learning (2nd Ed.)](http://incompleteideas.net/book/the-book-2nd.html)
 - [Farama Gymnasium](https://gymnasium.farama.org/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `平行強化學習` | [256 隻小鴨 GPU 平行 RL 牆](parallel_rl.md) | 到 Pollen MicroDuck 單機模擬器用鍵盤 WASD 親自測試抗干擾恢復！ |
+| `VLA 模型` | [VLA 視覺語言動作實驗室](vla.md) | 升級到 Gemini Robotics 具身展示廳，或體驗 Skild S1 少樣本 In-Context Learning。 |
+| `少樣本適應` | [Skild S1 少樣本 In-Context Learning](incontext.md) | 將情境示範與 UMI 手持採集、VLA 動作區塊結合，比較跨任務遷移能力。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — 空調配置比較
 - [ASHRAE Standards & Guidelines](https://www.ashrae.org/technical-resources/standards-and-guidelines)
 - [OpenFOAM Official Site](https://www.openfoam.com/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `熱流模擬` | [廠房熱流數位孿生原型](thermal.md) | 升級到 WebGPU 三維熱傳模擬，體驗真正三維空間的熱擴散與對流！ |
+| `WebGPU 3D` | [WebGPU 三維熱傳模擬](thermal3d.md) | 對比二維廠房熱流與 Photo-to-CFD，體驗 GPU 平行數值計算威力。 |
+| `流體力學` | [CFD 氣流模擬](air.md) | 切換顯示「溫度純量」進入廠房熱流模式，或挑戰 Photo-to-CFD 照片虛擬風洞。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — Wonik Allegro 官方 16-DOF 靈巧手＋手勢
 - [LEAP Hand Open-Source Dexterous Hand](https://github.com/leap-hand/LEAP_Hand_Sim)
 - [MuJoCo Menagerie Shadow Hand](https://github.com/google-deepmind/mujoco_menagerie/tree/main/shadow_hand)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `視觸覺感測` | [GelSight 視觸覺防滑落實驗室](tactile.md) | 搭配 Soft Body 草莓抓取或 Allegro 16-DOF 靈巧手挑戰精細力控。 |
+| `手勢控制` | [MediaPipe 手勢遙操作](hand.md) | 直接用 Webcam 手勢操控 16-DOF Allegro 靈巧手或 XLeRobot 雙臂！ |
+| `開麥互動` | [4 機器人節拍派對 (SO-101/Go2/MicroDuck)](beat_party.md) | 點進單一機種專屬實驗室（SO-101 / MicroDuck / Go2 / Allegro）深入調參。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

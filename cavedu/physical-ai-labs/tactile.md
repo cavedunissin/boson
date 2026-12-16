@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — GelSight 視觸覺感測與防滑落實驗室
 - [Meta AI TACTO Tactile Simulator](https://github.com/facebookresearch/tacto)
 - [DIGIT Tactile Sensor](https://digit.ml/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `柔體物理` | [Soft Body 草莓抓取](softgrasp.md) | 結合 GelSight 視觸覺防滑落實驗室，觀察柔體接觸力場分佈。 |
+| `靈巧操作` | [Wonik Allegro 16-DOF 靈巧手](dexhand.md) | 結合 GelSight 觸覺感測防滑落，或讓 4 台機器人在節拍派對同台演出！ |
+| `示範採集` | [UMI 手持夾爪資料蒐集](umi.md) | 將採集到的示範資料帶入 Skild S1 In-Context Learning 或 LeIsaac 評估策略。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

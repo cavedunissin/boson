@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — OpenFOAM 工程案例與 AI 工具鏈
 - [OpenFOAM Official User Guide](https://www.openfoam.com/documentation/user-guide)
 - [CFD Direct OpenFOAM v12 Guide](https://doc.cfd.direct/openfoam/user-guide-v12/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `風洞實驗` | [虛擬風洞尾流觀測](wind.md) | 拍一張物體照片丟進 Photo-to-CFD，立刻生成你的專屬虛擬風洞。 |
+| `WebGPU 3D` | [WebGPU 三維熱傳模擬](thermal3d.md) | 對比二維廠房熱流與 Photo-to-CFD，體驗 GPU 平行數值計算威力。 |
+| `影像轉 CFD` | [Photo-to-CFD 照片到虛擬風洞](photo.md) | 也可以挑戰 3D 資產的 NVIDIA 5-Step SimReady 管線，把模型變成機器人資產。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

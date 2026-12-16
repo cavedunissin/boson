@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — 廠房熱流數位孿生原型
 - [OpenFOAM Heat Transfer Solvers](https://www.openfoam.com/documentation/guides/latest/doc/guide-applications-solvers-heat-transfer.html)
 - [NVIDIA PhysicsNeMo (Modulus)](https://developer.nvidia.com/physicsnemo)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `空調優化` | [空調配置比較](hvac.md) | 用一鍵左右送風對照後，前往 AI 智慧工廠觀察多機台排程熱負載。 |
+| `WebGPU 3D` | [WebGPU 三維熱傳模擬](thermal3d.md) | 對比二維廠房熱流與 Photo-to-CFD，體驗 GPU 平行數值計算威力。 |
+| `數位孿生` | [AI 智慧工廠](factory.md) | 搭配廠房熱流數位孿生與工業機械手臂工作室，完整規劃智慧產線。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

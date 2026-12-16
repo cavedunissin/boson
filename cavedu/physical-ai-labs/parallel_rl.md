@@ -41,3 +41,15 @@ CAVEDU Physical AI Playground — 256 隻小鴨 GPU 平行強化學習視覺牆�
 - CAVEDU 教學：[Isaac Lab 平行強化學習教學](https://blog.cavedu.com/?s=Isaac+Lab)
 - 官方文件：[NVIDIA Isaac Lab Parallel RL](https://isaac-sim.github.io/IsaacLab/main/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `雙足機器人` | [Pollen MicroDuck 雙足模擬器](microduck.md) | 前往 256 隻小鴨 GPU 平行 RL 牆，親眼看小鴨如何學會走路與 Reward Hacking！ |
+| `強化學習入門` | [機器人學習競技場 (Q-learning)](learn.md) | 見識過表格 Q-learning，接著到 256 隻小鴨 GPU 平行 RL 牆看規模化訓練！ |
+| `策略評估` | [LeRobot EnvHub × NVIDIA LeIsaac](leisaac.md) | 到 XLeRobot 第一人稱實驗室親自遙操作，或用 World Models 預演失敗案例。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

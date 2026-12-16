@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — Unitree Go2 官方 3D 步態與抗推擠實驗
 - [ETH RSL legged_gym](https://github.com/leggedrobotics/legged_gym)
 - [MuJoCo Menagerie Unitree Go2](https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_go2)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `具身 VLM` | [Gemini Robotics 具身推理展示廳](gemini.md) | 對比 Meta V-JEPA 2 × NVIDIA Cosmos 世界模型與 Skild S1 少樣本適應！ |
+| `開麥互動` | [4 機器人節拍派對 (SO-101/Go2/MicroDuck)](beat_party.md) | 點進單一機種專屬實驗室（SO-101 / MicroDuck / Go2 / Allegro）深入調參。 |
+| `人形控制` | [世界級人形展示館 (G1/Apollo/H1)](humanoid_arena.md) | 從全身控制進階到 Gemini Robotics 具身推理與 VLA 視覺語言動作。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

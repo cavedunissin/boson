@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — Photo-to-CFD 照片到虛擬風洞
 - [Three.js GLTF / OBJ / STL Loaders](https://threejs.org/docs/#examples/en/loaders/GLTFLoader)
 - [NASA FoilSim Aerodynamics](https://www.grc.nasa.gov/www/k-12/airplane/foil3.html)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `風洞實驗` | [虛擬風洞尾流觀測](wind.md) | 拍一張物體照片丟進 Photo-to-CFD，立刻生成你的專屬虛擬風洞。 |
+| `WebGPU 3D` | [WebGPU 三維熱傳模擬](thermal3d.md) | 對比二維廠房熱流與 Photo-to-CFD，體驗 GPU 平行數值計算威力。 |
+| `SimReady 標準` | [NVIDIA 5-Step SimReady 管線](simready_pipeline.md) | 把校準好的資產放進 LeIsaac 策略評估或 XLeRobot 居家場景測試抓取！ |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

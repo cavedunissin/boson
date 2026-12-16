@@ -43,3 +43,15 @@ CAVEDU Physical AI Playground — UMI 手持夾爪資料蒐集與遙操作實驗
 - [Stanford UMI Official Repo](https://github.com/real-stanford/universal_manipulation_interface)
 - [Diffusion Policy Official Repo](https://github.com/real-stanford/diffusion_policy)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `少樣本適應` | [Skild S1 少樣本 In-Context Learning](incontext.md) | 將情境示範與 UMI 手持採集、VLA 動作區塊結合，比較跨任務遷移能力。 |
+| `策略評估` | [LeRobot EnvHub × NVIDIA LeIsaac](leisaac.md) | 到 XLeRobot 第一人稱實驗室親自遙操作，或用 World Models 預演失敗案例。 |
+| `雙臂協作` | [雙臂協作 (Bi-SO-101) 交接](bimanual.md) | 戴上第一人稱視角，用 MediaPipe 雙手同時遙操作 XLeRobot 完成居家任務。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

@@ -45,3 +45,15 @@ CAVEDU Physical AI Playground — Interactive Lab #01：Physics & Collision
 - [Rapier Colliders Documentation](https://rapier.rs/docs/user_guides/javascript/colliders)
 - [MuJoCo Contact & Friction Model](https://mujoco.readthedocs.io/en/stable/computation/index.html#contact)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `開源機械臂` | [SO-101 MuJoCo 動力學](so101.md) | 熟悉單臂控制後，挑戰雙臂交接 (Bi-SO-101) 或第一人稱 XLeRobot。 |
+| `柔體物理` | [Soft Body 草莓抓取](softgrasp.md) | 結合 GelSight 視觸覺防滑落實驗室，觀察柔體接觸力場分佈。 |
+| `SimReady 標準` | [NVIDIA 5-Step SimReady 管線](simready_pipeline.md) | 把校準好的資產放進 LeIsaac 策略評估或 XLeRobot 居家場景測試抓取！ |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)

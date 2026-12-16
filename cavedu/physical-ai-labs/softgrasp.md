@@ -53,3 +53,15 @@ CAVEDU Physical AI Playground — Interactive Lab #02：Soft Body 草莓抓取
 - [MuJoCo Deformable Objects](https://mujoco.readthedocs.io/en/stable/modeling.html#deformable-objects)
 - [Harvard Soft Robotics Toolkit](https://softroboticstoolkit.com/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
+
+## 延伸閱讀：我還可以做什麼
+
+完成本實驗後，推薦繼續挑戰以下相關互動實驗室（串聯學習路線）：
+
+| 延伸方向 | 推薦實驗室（GitBook 內嵌） | 你可以接著嘗試什麼 |
+| --- | --- | --- |
+| `視觸覺感測` | [GelSight 視觸覺防滑落實驗室](tactile.md) | 搭配 Soft Body 草莓抓取或 Allegro 16-DOF 靈巧手挑戰精細力控。 |
+| `靈巧操作` | [Wonik Allegro 16-DOF 靈巧手](dexhand.md) | 結合 GelSight 觸覺感測防滑落，或讓 4 台機器人在節拍派對同台演出！ |
+| `基礎物理` | [Interactive Lab #01：Physics & Collision](lab01.md) | 用 Rapier3D 與運動學夾爪測試不同摩擦係數下的方塊抓取與堆疊。 |
+
+- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
