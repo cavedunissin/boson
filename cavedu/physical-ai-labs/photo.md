@@ -1,0 +1,45 @@
+# Photo-to-CFD 照片到虛擬風洞
+
+> **領域分類**：旗艦實驗 ｜ **技術標籤**：`Three.js` `GLB/OBJ/STL` `LBM`
+
+上傳照片擠出輪廓或匯入三維網格，投影至二維虛擬風洞並自動比較多角度尾流表現。
+
+## 即時互動實驗（GitBook 內嵌）
+
+{% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/photo-cfd.html?embed=1" %}
+CAVEDU Physical AI Playground — Photo-to-CFD 照片到虛擬風洞
+{% endembed %}
+
+- **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/photo-cfd.html](https://cavedunissin.github.io/cavedu-physical-ai-playground/photo-cfd.html)
+- **精簡內嵌網址**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/photo-cfd.html?embed=1`
+
+## 核心技術與物理原理
+
+展示從單張照片或 3D 網格快速建立虛擬風洞測試件的流程，透過攻角旋轉與尾流對照探索幾何外形對氣動阻力的影響。
+
+- 單張影像背景分割與輪廓萃取
+- 2D 投影近似三維流場建模
+- D2Q9 LBM 氣動尾流分析
+- 攻角旋轉對照與 STL 匯出
+
+## 動手操作與課堂觀察題
+
+1. 觀察與調整：**預設形狀與尾流差異**，記錄參數變化前後的指標差異。
+2. 觀察與調整：**旋轉角度與流場變化**，記錄參數變化前後的指標差異。
+3. 觀察與調整：**入口速度與流速分布**，記錄參數變化前後的指標差異。
+4. 觀察與調整：**背景色差門檻與模型品質**，記錄參數變化前後的指標差異。
+5. 觀察與調整：**假設厚度與近似模型**，記錄參數變化前後的指標差異。
+6. 觀察與調整：**比較角度功能的使用**，記錄參數變化前後的指標差異。
+
+## 代表論文與官方技術來源
+
+### 代表論文（Key Papers）
+- [Fundamentals of Aerodynamics (6th Ed.)](https://www.mheducation.com/highered/product/fundamentals-aerodynamics-anderson/M9781259129919.html) — *John D. Anderson · McGraw-Hill 2017*
+- [Lattice Boltzmann Method for Fluid Flows](https://doi.org/10.1146/annurev.fluid.30.1.329) — *Chen & Doolen · Annual Review of Fluid Mechanics 1998*
+
+### 延伸教材與官方文件
+- CAVEDU 教學：[CFD 相關文章搜尋](https://blog.cavedu.com/?s=CFD)
+- 官方文件：[PhysicsNeMo 官方文件](https://docs.nvidia.com/physicsnemo/latest/)
+- [Three.js GLTF / OBJ / STL Loaders](https://threejs.org/docs/#examples/en/loaders/GLTFLoader)
+- [NASA FoilSim Aerodynamics](https://www.grc.nasa.gov/www/k-12/airplane/foil3.html)
+- [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

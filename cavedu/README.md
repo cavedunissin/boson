@@ -1,13 +1,20 @@
 # CAVEDU教育團隊
 
+{% hint style="success" %}
+### 🚀 全新主打專區：CAVEDU Physical AI 互動實驗室（41 個免安裝 3D 實驗）
 
+零環境建置、瀏覽器即開即玩！每個實驗頁皆提供原理導讀、操作觀察題並**直接內嵌互動模擬器**（支援 SO-101、XLeRobot、MicroDuck、Unitree Go2、Gemini Robotics、V-JEPA 2 × Cosmos 世界模型、256 隻小鴨平行 RL 與 CFD 虛擬風洞）。
 
-{% hint style="info" %}
-🚀 全新上線：CAVEDU Physical AI Playground（41 個免安裝瀏覽器 3D 機器人與物理 AI 互動實驗）
-
-* [📖 前往 Physical AI Playground 操作手冊 (GitBook) ↗](https://cavedu.gitbook.io/physical-ai-playground)
-* [🤖 直接開啟 41 個 3D 互動實驗室 ↗](https://cavedunissin.github.io/cavedu-physical-ai-playground/)
+* [🌟 進入 Physical AI 互動實驗室總覽（41 Labs）](physical-ai-labs/README.md)
+* [🤖 機器人與控制（19）](physical-ai-labs/robotics.md) ｜ [🌊 流體與熱傳 CFD（7）](physical-ai-labs/cfd.md) ｜ [🧠 感知與學習（10）](physical-ai-labs/perception-rl.md) ｜ [🏭 模擬與多代理（5）](physical-ai-labs/simulation.md)
+* [🌐 直接開啟全螢幕 Playground 網站 ↗](https://cavedunissin.github.io/cavedu-physical-ai-playground/)
 {% endhint %}
+
+### ⭐ 精選主打 Physical AI Labs
+
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>🦾 XLeRobot 第一人稱雙臂遙操作</strong></td><td>頭戴視角＋MediaPipe 雙手追蹤操作兩支官方 SO-101，挑戰開冰箱、澆花、擦桌面與電子鼓。</td><td><a href="physical-ai-labs/xlerobot.md">xlerobot.md</a></td></tr><tr><td><strong>🧠 Gemini Robotics 3D 展示廳</strong></td><td>具身空間推理、Bounding Box 指向與多步驟機械臂任務規劃互動展示。</td><td><a href="physical-ai-labs/gemini.md">gemini.md</a></td></tr><tr><td><strong>🌌 World Models（V-JEPA 2 × Cosmos）</strong></td><td>視覺抗干擾與平行宇宙 3 條 Rollout 預演，支援拖放障礙物測試。</td><td><a href="physical-ai-labs/world_models.md">world_models.md</a></td></tr><tr><td><strong>🦆 256 隻小鴨 GPU 平行 RL 牆</strong></td><td>256 隻 Pollen MicroDuck 同步強化學習訓練與 Reward Hacking 現場觀察。</td><td><a href="physical-ai-labs/parallel_rl.md">parallel_rl.md</a></td></tr></tbody></table>
+
+---
 
 ## CAVEDU 教育團隊・教學資源中心
 

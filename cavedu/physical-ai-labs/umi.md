@@ -1,0 +1,45 @@
+# UMI 手持夾爪資料蒐集與遙操作實驗室
+
+> **領域分類**：模仿學習與遙操作 ｜ **技術標籤**：`UMI Gripper` `ArUco Fisheye` `MediaPipe 21pt`
+
+Stanford UMI 手持夾爪 3D 實體還原（黃色 TPU 指墊＋復位彈簧＋3 張 ArUco）：即時 115° 廣角腕部魚眼視角、光學夾寬量測、手勢遙操作與示範資料集匯出。
+
+## 即時互動實驗（GitBook 內嵌）
+
+{% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/umi.html?embed=1" %}
+CAVEDU Physical AI Playground — UMI 手持夾爪資料蒐集與遙操作實驗室
+{% endembed %}
+
+- **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/umi.html](https://cavedunissin.github.io/cavedu-physical-ai-playground/umi.html)
+- **精簡內嵌網址**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/umi.html?embed=1`
+
+## 核心技術與物理原理
+
+展示 UMI 如何以手持夾爪與魚眼相機在野外收集人類操作示範，並結合 Diffusion Policy 實現跨機械臂本體的零樣本策略遷移。
+
+- Universal Manipulation Interface (UMI)
+- Diffusion Policy 擴散動作生成
+- 手持式去本體化示範採集
+- 相對姿態空間與延遲匹配
+
+## 動手操作與課堂觀察題
+
+1. 觀察與調整：**無機器人本體的手持示範採集**，記錄參數變化前後的指標差異。
+2. 觀察與調整：**腕部廣角相機與側鏡立體視角**，記錄參數變化前後的指標差異。
+3. 觀察與調整：**相對末端軌跡 (Relative Action) 表示**，記錄參數變化前後的指標差異。
+4. 觀察與調整：**擴散策略 (Diffusion Policy) 多模態動作分布**，記錄參數變化前後的指標差異。
+5. 觀察與調整：**資料集規模與跨場景零樣本遷移**，記錄參數變化前後的指標差異。
+6. 觀察與調整：**延遲補償與動作推論頻率**，記錄參數變化前後的指標差異。
+
+## 代表論文與官方技術來源
+
+### 代表論文（Key Papers）
+- [Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots](https://arxiv.org/abs/2402.10329) — *Chi et al. · RSS 2024*
+- [Diffusion Policy: Visuomotor Policy Learning via Action Diffusion](https://arxiv.org/abs/2303.04137) — *Chi et al. · RSS 2023*
+
+### 延伸教材與官方文件
+- CAVEDU 教學：[UMI 與模仿學習資料蒐集](https://blog.cavedu.com/?s=SO-101)
+- 官方文件：[UMI: Universal Manipulation Interface](https://umi-gripper.github.io/)
+- [Stanford UMI Official Repo](https://github.com/real-stanford/universal_manipulation_interface)
+- [Diffusion Policy Official Repo](https://github.com/real-stanford/diffusion_policy)
+- [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

@@ -1,0 +1,53 @@
+# Pollen MicroDuck 官方 3D 雙足模擬器
+
+> **領域分類**：雙足步態與平衡 ｜ **技術標籤**：`Pollen GLB` `Bipedal IK` `CoM / ZMP`
+
+載入 Pollen Robotics 官方 MicroDuck 3D 網格與運動學結構：WASD 行走轉向、天線與頭部表情、支撐多邊形與「推一下」抗干擾恢復。
+
+## 即時互動實驗（GitBook 內嵌）
+
+{% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/microduck.html?embed=1" %}
+CAVEDU Physical AI Playground — Pollen MicroDuck 官方 3D 雙足模擬器
+{% endembed %}
+
+- **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/microduck.html](https://cavedunissin.github.io/cavedu-physical-ai-playground/microduck.html)
+- **精簡內嵌網址**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/microduck.html?embed=1`
+
+## 教學情境快速切換（URL 預設參數）
+
+在 GitBook 講義的不同小節中，可直接嵌入以下預設狀態連結：
+
+- **鴨眼 POV ＋ 語意分割模式（Isaac Lab 視覺）**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/microduck.html?embed=1&view=head&vision=semantic`
+- **深度圖感測模式（Depth Camera）**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/microduck.html?embed=1&view=iso&vision=depth`
+- **零件分割模式（Part Segmentation）**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/microduck.html?embed=1&vision=part`
+
+## 核心技術與物理原理
+
+展示受 Disney BDX 啟發的開源迷你雙足機器人如何在 MuJoCo 物理引擎中透過強化學習策略維持動態平衡與步態追蹤。
+
+- 開源迷你雙足機器人 (Open Duck Mini)
+- 強化學習步態策略 (RL Locomotion)
+- 倒單擺動態平衡
+- Sim-to-Real 關節追蹤
+
+## 動手操作與課堂觀察題
+
+1. 觀察與調整：**步態頻率與前進速度**，記錄參數變化前後的指標差異。
+2. 觀察與調整：**軀幹俯仰角與平衡穩定性**，記錄參數變化前後的指標差異。
+3. 觀察與調整：**地形擾動下的步態回復**，記錄參數變化前後的指標差異。
+4. 觀察與調整：**關節阻尼與擺動腿軌跡**，記錄參數變化前後的指標差異。
+5. 觀察與調整：**左右轉向偏航控制**，記錄參數變化前後的指標差異。
+6. 觀察與調整：**策略推理頻率與 Sim2Real 表現**，記錄參數變化前後的指標差異。
+
+## 代表論文與官方技術來源
+
+### 代表論文（Key Papers）
+- [Design and Control of a Bipedal Robotic Character](https://arxiv.org/abs/2402.07855) — *Grandia et al. (Disney Research) · ICRA 2024*
+- [Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning](https://arxiv.org/abs/2109.11978) — *Rudin et al. · CoRL 2022*
+
+### 延伸教材與官方文件
+- CAVEDU 教學：[雙足與人形機器人教學](https://blog.cavedu.com/?s=robot)
+- 官方文件：[Isaac Lab 雙足步態訓練](https://isaac-sim.github.io/IsaacLab/main/)
+- [Open Duck Mini Official Repo](https://github.com/apirrone/Open_Duck_Mini)
+- [MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground)
+- [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

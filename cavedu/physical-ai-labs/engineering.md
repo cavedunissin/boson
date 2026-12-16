@@ -1,0 +1,45 @@
+# OpenFOAM 工程案例與 AI 工具鏈
+
+> **領域分類**：工程 CFD ｜ **技術標籤**：`OpenFOAM` `Reynolds` `Python`
+
+即時計算雷諾數並產出 OpenFOAM 矩形流道案例腳本，銜接真實工程 CFD 與 PhysicsNeMo。
+
+## 即時互動實驗（GitBook 內嵌）
+
+{% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/engineering.html?embed=1" %}
+CAVEDU Physical AI Playground — OpenFOAM 工程案例與 AI 工具鏈
+{% endembed %}
+
+- **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/engineering.html](https://cavedunissin.github.io/cavedu-physical-ai-playground/engineering.html)
+- **精簡內嵌網址**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/engineering.html?embed=1`
+
+## 核心技術與物理原理
+
+將瀏覽器探索銜接至工程級 CFD 流程，依據流道尺度與流體性質估算雷諾數並自動輸出標準 OpenFOAM 案例腳本。
+
+- 雷諾數 Re = uH/ν 臨界判別
+- OpenFOAM 案例字典自動產生
+- 層流與紊流過渡評估
+- 有限體積法 (FVM) 前處理
+
+## 動手操作與課堂觀察題
+
+1. 觀察與調整：**入口速度與雷諾數**，記錄參數變化前後的指標差異。
+2. 觀察與調整：**運動黏度與層流假設**，記錄參數變化前後的指標差異。
+3. 觀察與調整：**Re 超過 2300 的警示**，記錄參數變化前後的指標差異。
+4. 觀察與調整：**流道高度 H=4 m 的影響**，記錄參數變化前後的指標差異。
+5. 觀察與調整：**產生 OpenFOAM 案例腳本**，記錄參數變化前後的指標差異。
+6. 觀察與調整：**低速層流範本適用範圍**，記錄參數變化前後的指標差異。
+
+## 代表論文與官方技術來源
+
+### 代表論文（Key Papers）
+- [A Tensorial Approach to Computational Continuum Mechanics using Object-Oriented Techniques](https://doi.org/10.1063/1.168744) — *Weller et al. · Computers in Physics 1998*
+- [An Experimental Investigation of the Circumstances Which Determine Whether the Motion of Water Shall Be Direct or Sinuous](https://doi.org/10.1098/rstl.1883.0029) — *Osborne Reynolds · Phil. Trans. R. Soc. 1883*
+
+### 延伸教材與官方文件
+- CAVEDU 教學：[相關技術文章搜尋](https://blog.cavedu.com/?s=PhysicsNeMo)
+- 官方文件：[PhysicsNeMo 官方文件](https://docs.nvidia.com/physicsnemo/latest/)
+- [OpenFOAM Official User Guide](https://www.openfoam.com/documentation/user-guide)
+- [CFD Direct OpenFOAM v12 Guide](https://doc.cfd.direct/openfoam/user-guide-v12/)
+- [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

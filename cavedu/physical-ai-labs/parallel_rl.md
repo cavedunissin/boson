@@ -1,0 +1,43 @@
+# 256 隻小鴨 GPU 平行強化學習視覺牆（Reward Hacking）
+
+> **領域分類**：大規模平行強化學習 ｜ **技術標籤**：`256 Envs` `Isaac Lab / MJX` `Reward Hacking`
+
+單一畫布同時運行 256 隻平行訓練小鴨：觀察從 Gen 1 集體亂摔演化到 Gen 200 齊步衝刺，並即時調爆獎勵權重親眼目擊集體躺平省電、彈簧腿狂跳等 Reward Hacking 名場面。
+
+## 即時互動實驗（GitBook 內嵌）
+
+{% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/parallel-rl.html?embed=1" %}
+CAVEDU Physical AI Playground — 256 隻小鴨 GPU 平行強化學習視覺牆（Reward Hacking）
+{% endembed %}
+
+- **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/parallel-rl.html](https://cavedunissin.github.io/cavedu-physical-ai-playground/parallel-rl.html)
+- **精簡內嵌網址**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/parallel-rl.html?embed=1`
+
+## 教學情境快速切換（URL 預設參數）
+
+在 GitBook 講義的不同小節中，可直接嵌入以下預設狀態連結：
+
+- **健康 PPO 行走（Gen 180）**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/parallel-rl.html?embed=1&preset=healthy&gen=180`
+- **Reward Hack #1：集體躺平省電**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/parallel-rl.html?embed=1&preset=flop`
+- **Reward Hack #2：彈簧腿原地狂跳**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/parallel-rl.html?embed=1&preset=pogo`
+- **Reward Hack #3：螃蟹側滾衝刺**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/parallel-rl.html?embed=1&preset=crab`
+
+## 核心技術與物理原理
+
+- 技術模組：Three.js InstancedMesh (256 Envs)、PPO 平行強化學習概念、Reward Hacking 視覺化
+
+## 動手操作與課堂觀察題
+
+1. 觀察與調整：**256 平行環境與樣本效率加速**，記錄參數變化前後的指標差異。
+2. 觀察與調整：**Gen 1 到 Gen 200 的步態收斂過程**，記錄參數變化前後的指標差異。
+3. 觀察與調整：**耗能懲罰過高導致集體躺平省電 (Reward Hacking)**，記錄參數變化前後的指標差異。
+4. 觀察與調整：**跳躍獎勵過高導致彈簧腿原地刷分**，記錄參數變化前後的指標差異。
+5. 觀察與調整：**移除姿態懲罰後的側滾作弊行為**，記錄參數變化前後的指標差異。
+6. 觀察與調整：**獎勵權重平衡與健康 PPO 策略**，記錄參數變化前後的指標差異。
+
+## 代表論文與官方技術來源
+
+### 延伸教材與官方文件
+- CAVEDU 教學：[Isaac Lab 平行強化學習教學](https://blog.cavedu.com/?s=Isaac+Lab)
+- 官方文件：[NVIDIA Isaac Lab Parallel RL](https://isaac-sim.github.io/IsaacLab/main/)
+- [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

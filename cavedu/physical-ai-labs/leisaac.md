@@ -1,0 +1,46 @@
+# LeRobot EnvHub × NVIDIA LeIsaac 策略評估工作室
+
+> **領域分類**：雲端策略評估 ｜ **技術標籤**：`LeRobot EnvHub` `LeIsaac` `ACT / SmolVLA / GR00T`
+
+搭載官方 SO-101 3D STL 與 Front/Wrist 即時雙鏡頭：切換 3 種 LeIsaac 任務與 4 種策略（ACT / Diffusion / SmolVLA / GR00T N1.5），一鍵執行 10 回合基準評估與複製 lerobot-eval 指令。
+
+## 即時互動實驗（GitBook 內嵌）
+
+{% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/leisaac-hub.html?embed=1" %}
+CAVEDU Physical AI Playground — LeRobot EnvHub × NVIDIA LeIsaac 策略評估工作室
+{% endembed %}
+
+- **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/leisaac-hub.html](https://cavedunissin.github.io/cavedu-physical-ai-playground/leisaac-hub.html)
+- **精簡內嵌網址**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/leisaac-hub.html?embed=1`
+
+## 核心技術與物理原理
+
+展示如何串聯 Hugging Face LeRobot 生態系與 GPU 物理模擬環境，建立從遙操作資料採集、模仿學習訓練到模擬與實機部署的一貫化流程。
+
+- LeRobot × Isaac Lab 整合管線
+- 標準化機器人示範資料集格式
+- 並行模擬策略評測
+- 低成本硬體 Sim-to-Real 閉迴路
+
+## 動手操作與課堂觀察題
+
+1. 觀察與調整：**LeRobot Dataset v2 序列資料結構**，記錄參數變化前後的指標差異。
+2. 觀察與調整：**模擬遙操作錄製與自動回放驗證**，記錄參數變化前後的指標差異。
+3. 觀察與調整：**視覺領域隨機化 (光影／紋理) 強度**，記錄參數變化前後的指標差異。
+4. 觀察與調整：**ACT / Diffusion / SmolVLA 策略跨場景評估**，記錄參數變化前後的指標差異。
+5. 觀察與調整：**低成本 SO-101 模擬與實體關節對齊**，記錄參數變化前後的指標差異。
+6. 觀察與調整：**資料集回合數與策略泛化曲線**，記錄參數變化前後的指標差異。
+
+## 代表論文與官方技術來源
+
+### 代表論文（Key Papers）
+- [Orbit: A Unified Simulation Framework for Interactive Robot Learning Environments](https://arxiv.org/abs/2301.04195) — *Mittal et al. · IEEE RA-L 2023*
+- [SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics](https://arxiv.org/abs/2506.01844) — *Shukor et al. · arXiv 2025*
+
+### 延伸教材與官方文件
+- CAVEDU 教學：[SO-101 虛實整合與 LeRobot 教學](https://blog.cavedu.com/2026/04/25/nvidia-so101-sim2real/)
+- 官方文件：[HuggingFace LeRobot EnvHub × LeIsaac](https://huggingface.co/docs/lerobot/en/envhub_leisaac)
+- [Lightwheel LeIsaac](https://github.com/LightwheelAI/leisaac)
+- [Hugging Face LeRobot](https://github.com/huggingface/lerobot)
+- [NVIDIA Isaac Lab](https://github.com/isaac-sim/IsaacLab)
+- [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

@@ -1,0 +1,45 @@
+# Skild S1 風格：In-Context Learning 少樣本適應
+
+> **領域分類**：Foundation Policy ｜ **技術標籤**：`Skild S1` `0/1/3-Shot` `Cross-Attention`
+
+免權重更新（Frozen Backbone）少樣本即時適應：將 1–3 組示範放進 Context Buffer，觀察官方 SO-101 立即學會顏色反轉、高弧避障與堆疊新規則與 Cross-Attention 權重。
+
+## 即時互動實驗（GitBook 內嵌）
+
+{% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/in-context.html?embed=1" %}
+CAVEDU Physical AI Playground — Skild S1 風格：In-Context Learning 少樣本適應
+{% endembed %}
+
+- **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/in-context.html](https://cavedunissin.github.io/cavedu-physical-ai-playground/in-context.html)
+- **精簡內嵌網址**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/in-context.html?embed=1`
+
+## 核心技術與物理原理
+
+展示機器人策略如何在不重新訓練權重的情況下，僅憑數段情境示範即時推斷新任務目標並泛化至未見物體配置。
+
+- In-Context Imitation Learning (ICIL)
+- Few-Shot 跨任務提示條件化
+- 無權重更新線上快速適應
+- 多任務示範檢索與軌跡對齊
+
+## 動手操作與課堂觀察題
+
+1. 觀察與調整：**示範範例數 (K-shot) 與任務成功率**，記錄參數變化前後的指標差異。
+2. 觀察與調整：**無梯度更新下的新技能快速適應**，記錄參數變化前後的指標差異。
+3. 觀察與調整：**示範品質與語意相似度影響**，記錄參數變化前後的指標差異。
+4. 觀察與調整：**跨物體外觀與空間位置的泛化**，記錄參數變化前後的指標差異。
+5. 觀察與調整：**情境視窗長度與動作一致性**，記錄參數變化前後的指標差異。
+6. 觀察與調整：**提示示範 vs 微調 (Fine-tuning) 比較**，記錄參數變化前後的指標差異。
+
+## 代表論文與官方技術來源
+
+### 代表論文（Key Papers）
+- [Keypoint Action Tokens Enable In-Context Imitation Learning in Robotics (KAT)](https://arxiv.org/abs/2403.19578) — *Di Palo & Johns · RSS 2024*
+- [In-Context Imitation Learning via Next-Token Prediction (ICRT)](https://arxiv.org/abs/2408.15980) — *Fu et al. · arXiv 2024*
+
+### 延伸教材與官方文件
+- CAVEDU 教學：[Foundation Policy 與模仿學習](https://blog.cavedu.com/?s=VLA)
+- 官方文件：[Skild AI S1 In-Context Learning](https://skild.ai/blogs/s1)
+- [ICRT Project Page](https://icrt.dev/)
+- [Open X-Embodiment Dataset](https://robotics-transformer-x.github.io/)
+- [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

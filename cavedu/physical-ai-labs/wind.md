@@ -1,0 +1,45 @@
+# 虛擬風洞
+
+> **領域分類**：流體力學 ｜ **技術標籤**：`Wake Flow` `D2Q9 LBM`
+
+調整入口流速與運動黏度，即時觀察圓柱障礙物周圍的速度場與尾流渦街。
+
+## 即時互動實驗（GitBook 內嵌）
+
+{% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/thermal.html?mode=wind&embed=1" %}
+CAVEDU Physical AI Playground — 虛擬風洞
+{% endembed %}
+
+- **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/thermal.html?mode=wind](https://cavedunissin.github.io/cavedu-physical-ai-playground/thermal.html?mode=wind)
+- **精簡內嵌網址**：`https://cavedunissin.github.io/cavedu-physical-ai-playground/thermal.html?mode=wind&embed=1`
+
+## 核心技術與物理原理
+
+模擬鈍體圓柱在均勻來流下的邊界層分離與尾流振盪，呈現入口速度與運動黏度變化如何觸發週期性卡門渦街。
+
+- 圓柱繞流與卡門渦街
+- D2Q9 LBM 尾流觀測
+- 雷諾數與流場穩定性
+- 速度虧損與渦度視覺化
+
+## 動手操作與課堂觀察題
+
+1. 觀察與調整：**入口速度與尾流長度**，記錄參數變化前後的指標差異。
+2. 觀察與調整：**運動黏度與尾流振盪**，記錄參數變化前後的指標差異。
+3. 觀察與調整：**圓柱後方的速度虧損**，記錄參數變化前後的指標差異。
+4. 觀察與調整：**網格解析度與尾流細節**，記錄參數變化前後的指標差異。
+5. 觀察與調整：**流速顯示判讀尾流**，記錄參數變化前後的指標差異。
+6. 觀察與調整：**黏度提高後的流場穩定**，記錄參數變化前後的指標差異。
+
+## 代表論文與官方技術來源
+
+### 代表論文（Key Papers）
+- [Vortex Dynamics in the Cylinder Wake](https://doi.org/10.1146/annurev.fluid.28.1.477) — *C. H. K. Williamson · Annual Review of Fluid Mechanics 1996*
+- [On the Development of Turbulent Wakes from Vortex Streets](https://ntrs.nasa.gov/citations/19930092205) — *Anatol Roshko · NACA Report 1191 (1954)*
+
+### 延伸教材與官方文件
+- CAVEDU 教學：[PhysicsNeMo 相關文章搜尋](https://blog.cavedu.com/?s=PhysicsNeMo)
+- 官方文件：[PhysicsNeMo 官方文件](https://docs.nvidia.com/physicsnemo/latest/)
+- [NASA Glenn Beginner's Guide to Aerodynamics](https://www.grc.nasa.gov/www/k-12/airplane/bga.html)
+- [OpenLB Examples](https://www.openlb.net/)
+- [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
