@@ -22,6 +22,7 @@
     * [工業與協作機械手臂 3D 工作室（UR10e / KUKA / FR3 / ABB）](physical-ai-labs/industrial_arms.md)
     * [SO-101 × Go2 × MicroDuck × Allegro 機器人節拍派對](physical-ai-labs/beat_party.md)
     * [XLeRobot 第一人稱雙手 SO-101 居家互動實驗室](physical-ai-labs/xlerobot.md)
+    * [3D 馬克杯擬真力回饋與雙手追蹤工作室](physical-ai-labs/mug_haptics.md)
   * [🌊 流體與熱傳 CFD（7 Labs）](physical-ai-labs/cfd.md)
     * [CFD 氣流模擬](physical-ai-labs/air.md)
     * [廠房熱流數位孿生原型](physical-ai-labs/thermal.md)
