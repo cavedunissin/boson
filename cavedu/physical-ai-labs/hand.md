@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — MediaPipe 手勢遙操作
 | `開源機械臂` | [SO-101 MuJoCo 動力學](so101.md) | 熟悉單臂控制後，挑戰雙臂交接 (Bi-SO-101) 或第一人稱 XLeRobot。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[AI 手勢控制機械手臂入門套件 ↗](https://robotkingdom.com.tw/products/?q=機械手臂)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=so-arm)
+- **實作搭配說明**：用電腦攝影機與 MediaPipe 手勢遙操作真實桌面機械手臂。

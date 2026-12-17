@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — AI 智慧工廠
 | `多代理協作` | [群體智慧多代理避讓](fleet.md) | 延伸到 AI 智慧工廠排程，比較多機台動態派工與交通壅塞控制。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[AIoT 智慧工廠感測與自動控制套件 ↗](https://robotkingdom.com.tw/products/?q=AIoT)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=ROS2)
+- **實作搭配說明**：結合 Raspberry Pi Pico W / Arduino 與工業感測器建構智慧產線。

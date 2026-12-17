@@ -53,3 +53,9 @@ CAVEDU Physical AI Playground — 256 隻小鴨 GPU 平行強化學習視覺牆�
 | `策略評估` | [LeRobot EnvHub × NVIDIA LeIsaac](leisaac.md) | 到 XLeRobot 第一人稱實驗室親自遙操作，或用 World Models 預演失敗案例。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[NVIDIA Jetson Orin Nano Super 開發者套件（67 TOPS） ↗](https://robotkingdom.com.tw/products/?q=Jetson+Orin+Nano)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=Jetson)
+- **實作搭配說明**：將平行強化學習訓練完成的輕量化策略（Policy）部署到實體邊緣裝置。

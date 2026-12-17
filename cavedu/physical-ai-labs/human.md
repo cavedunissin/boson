@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — 人形機器人實驗
 | `四足機器人` | [Unitree Go2 步態與抗推擠](quadruped.md) | 到 Gemini Robotics 展示廳用自然語言指揮 Go2 繞過三角錐與低姿態穿越。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[雙足與人形機器人機構與平衡感測套件 ↗](https://robotkingdom.com.tw/products/?q=伺服馬達)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=陀螺儀)
+- **實作搭配說明**：從高扭力數位舵機與 IMU 姿態感測器開始打造雙足平衡結構。

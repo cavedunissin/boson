@@ -63,3 +63,9 @@ CAVEDU Physical AI Playground — 工業與協作機械手臂 3D 工作室（UR1
 | `數位孿生` | [AI 智慧工廠](factory.md) | 搭配廠房熱流數位孿生與工業機械手臂工作室，完整規劃智慧產線。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[高自由度工業與協作機械手臂選購專區 ↗](https://robotkingdom.com.tw/products/?q=機械手臂)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=so-arm)
+- **實作搭配說明**：從教育型 6-DOF 機械臂進階至工業自動化手臂與夾爪周邊。

@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — 機械手臂操作實驗
 | `工業與協作` | [工業手臂工作室 (UR10e/KUKA/FR3)](industrial_arms.md) | 匯入自己的物件到 NVIDIA 5-Step SimReady 管線，打造物理可抓取資產。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[RK-MeArm / SO-ARM 開源教育機械手臂 ↗](https://robotkingdom.com.tw/products/?q=機械手臂)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=MeArm)
+- **實作搭配說明**：適合課堂入門逆向運動學（IK）與多軸伺服馬達控制的實體手臂。

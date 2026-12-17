@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — Unitree Go2 官方 3D 步態與抗推擠實驗
 | `人形控制` | [世界級人形展示館 (G1/Apollo/H1)](humanoid_arena.md) | 從全身控制進階到 Gemini Robotics 具身推理與 VLA 視覺語言動作。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[NVIDIA Jetson Orin 邊緣運算與四足機器人周邊 ↗](https://robotkingdom.com.tw/products/?q=Jetson+Orin)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=ROS2)
+- **實作搭配說明**：Jetson Orin Super 與深度攝影機、光達模組，支援四足機器人自主導航與二次開發。

@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — WebGPU 三維熱傳
 | `工程求解` | [OpenFOAM 工程案例與 AI 工具鏈](engineering.md) | 將 Reynolds 數估計參數套用到 D2Q9 虛擬風洞或 WebGPU 3D 熱傳驗證。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[NVIDIA Jetson Orin Super 高效能邊緣運算套件 ↗](https://robotkingdom.com.tw/products/?q=Jetson+Orin+Nano)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=溫度)
+- **實作搭配說明**：以高效能 GPU 邊緣平台加速物理計算與即時三維熱場推論。

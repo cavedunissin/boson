@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — 合成資料工廠
 | `示範採集` | [UMI 手持夾爪資料蒐集](umi.md) | 將採集到的示範資料帶入 Skild S1 In-Context Learning 或 LeIsaac 評估策略。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[AI 視覺攝影機與邊緣合成資料開發套件 ↗](https://robotkingdom.com.tw/products/?q=攝影機)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=Jetson+Orin)
+- **實作搭配說明**：搭配真實攝影機與 Jetson 平台驗證 Domain Randomization 訓練成效。

@@ -56,3 +56,9 @@ CAVEDU Physical AI Playground — LeRobot EnvHub × NVIDIA LeIsaac 策略評估�
 | `平行強化學習` | [256 隻小鴨 GPU 平行 RL 牆](parallel_rl.md) | 到 Pollen MicroDuck 單機模擬器用鍵盤 WASD 親自測試抗干擾恢復！ |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[SO-ARM101 × LeRobot × Isaac Lab 虛實整合套件 ↗](https://robotkingdom.com.tw/product/woworobo-so-arm101-ai-arm-kit-pro-3d-assembly/)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=so-arm)
+- **實作搭配說明**：LeIsaac 模擬評估後的 Sim2Real 真機對接硬體首選。

@@ -63,3 +63,9 @@ CAVEDU Physical AI Playground — World Models 工作室（Meta V-JEPA 2 × NVID
 | `虛實落差` | [Sim2Real 挑戰](gap.md) | 親眼驗證質量誤差後，前往 World Models 或 LeIsaac 體驗域隨機化。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[NVIDIA Jetson Orin 邊緣視覺與世界模型開發套件 ↗](https://robotkingdom.com.tw/products/?q=Jetson+Orin)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=攝影機)
+- **實作搭配說明**：高速邊緣 AI 平台，支援視覺表徵推論與即時環境預測。

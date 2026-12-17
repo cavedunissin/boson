@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — 雙臂協作（Bi-SO-101 / ALOHA）物體交�
 | `開源機械臂` | [SO-101 MuJoCo 動力學](so101.md) | 熟悉單臂控制後，挑戰雙臂交接 (Bi-SO-101) 或第一人稱 XLeRobot。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[WOWOROBO SO-ARM101 雙臂協作實驗套件（建議 2 組） ↗](https://robotkingdom.com.tw/product/woworobo-so-arm101-ai-arm-kit-pro-3d-assembly/)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=so-arm)
+- **實作搭配說明**：搭配雙組 SO-ARM101 即可在桌面實作 ALOHA / Bi-SO-101 雙臂空中交接。

@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — 群體智慧
 | `幾何控制` | [3D 四軸無人機穿環競速](quadrotor.md) | 比較群體智慧多機避讓，或進階到 SLAM 建圖探索未知障礙空間。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[多機協作與自走車群體導航套件 ↗](https://robotkingdom.com.tw/products/?q=自走車)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=ROS2)
+- **實作搭配說明**：多台行動機器人協作避障與 ROS 2 多機通訊實戰。

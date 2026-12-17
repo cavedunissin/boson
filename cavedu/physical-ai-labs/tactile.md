@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — GelSight 視觸覺感測與防滑落實驗室
 | `示範採集` | [UMI 手持夾爪資料蒐集](umi.md) | 將採集到的示範資料帶入 Skild S1 In-Context Learning 或 LeIsaac 評估策略。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[靈巧手與觸覺／力量感測器開發套件 ↗](https://robotkingdom.com.tw/products/?q=Amazing+Hand)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=感測器)
+- **實作搭配說明**：搭配壓力／觸覺感測模組實作防滑落閉迴路夾持控制。

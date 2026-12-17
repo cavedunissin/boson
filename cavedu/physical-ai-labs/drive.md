@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — 自主駕駛實驗
 | `物理世界模型` | [World Models (V-JEPA 2 × Cosmos)](world_models.md) | 拖放障礙物測試 3 條平行宇宙後，到 Gemini Robotics 展示廳看多機規劃。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[ROS 2 自走車與視覺循跡開發套件 ↗](https://robotkingdom.com.tw/products/?q=自走車)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=ROS2)
+- **實作搭配說明**：搭載馬達驅動與感測器，將模擬器的 Pure Pursuit 轉向控制搬上真實車體。

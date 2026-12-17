@@ -53,3 +53,9 @@ CAVEDU Physical AI Playground — SimReady 資產工作室
 | `工業與協作` | [工業手臂工作室 (UR10e/KUKA/FR3)](industrial_arms.md) | 匯入自己的物件到 NVIDIA 5-Step SimReady 管線，打造物理可抓取資產。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[Jetson Orin ＋ 深度攝影機資產建模套件 ↗](https://robotkingdom.com.tw/products/?q=Jetson+Orin)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=攝影機)
+- **實作搭配說明**：從真實物體採集與模擬測試剛體碰撞與摩擦力參數。

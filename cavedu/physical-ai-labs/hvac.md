@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — 空調配置比較
 | `流體力學` | [CFD 氣流模擬](air.md) | 切換顯示「溫度純量」進入廠房熱流模式，或挑戰 Photo-to-CFD 照片虛擬風洞。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[智慧空調環境感測（溫溼度 / CO2 / 風扇）套件 ↗](https://robotkingdom.com.tw/products/?q=溫溼度)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=AIoT)
+- **實作搭配說明**：量測真實室內溫溼度分佈並驗證空調配置最佳化效果。

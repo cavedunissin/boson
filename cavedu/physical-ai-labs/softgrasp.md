@@ -65,3 +65,9 @@ CAVEDU Physical AI Playground — Interactive Lab #02：Soft Body 草莓抓取
 | `基礎物理` | [Interactive Lab #01：Physics & Collision](lab01.md) | 用 Rapier3D 與運動學夾爪測試不同摩擦係數下的方塊抓取與堆疊。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[柔體夾爪與靈巧抓取感測套件 ↗](https://robotkingdom.com.tw/products/?q=夾爪)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=機械手臂)
+- **實作搭配說明**：探討不同夾持力與軟性接觸下的抓取穩定度。

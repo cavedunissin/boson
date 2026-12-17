@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — SLAM 建圖探索
 | `幾何控制` | [3D 四軸無人機穿環競速](quadrotor.md) | 比較群體智慧多機避讓，或進階到 SLAM 建圖探索未知障礙空間。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[RK-ROS2 核心系統 ＋ LiDAR / ZED 2i SLAM 套件 ↗](https://robotkingdom.com.tw/products/?q=ROS2)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=LiDAR)
+- **實作搭配說明**：預載 ROS 2 與 Jetson Orin Nano Super，直接開箱實作光達建圖與導航。

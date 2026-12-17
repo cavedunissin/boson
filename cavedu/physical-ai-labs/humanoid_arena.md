@@ -56,3 +56,9 @@ CAVEDU Physical AI Playground — 世界級人形機器人展示館（Unitree G1
 | `具身 VLM` | [Gemini Robotics 具身推理展示廳](gemini.md) | 對比 Meta V-JEPA 2 × NVIDIA Cosmos 世界模型與 Skild S1 少樣本適應！ |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[NVIDIA Jetson Orin 具身 AI 核心開發套件 ↗](https://robotkingdom.com.tw/products/?q=Jetson+Orin)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=機器人)
+- **實作搭配說明**：人形機器人與全身控制（WBC）邊緣推論的高算力核心平台。

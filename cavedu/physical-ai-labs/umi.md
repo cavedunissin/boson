@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — UMI 手持夾爪資料蒐集與遙操作實驗
 | `雙臂協作` | [雙臂協作 (Bi-SO-101) 交接](bimanual.md) | 戴上第一人稱視角，用 MediaPipe 雙手同時遙操作 XLeRobot 完成居家任務。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[SO-ARM101 夾爪與 UMI 資料蒐集實作套件 ↗](https://robotkingdom.com.tw/product/woworobo-so-arm101-ai-arm-kit-pro-3d-assembly/)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=so-arm)
+- **實作搭配說明**：結合夾爪硬體與攝影機採集真實示範軌跡，訓練 Diffusion Policy。

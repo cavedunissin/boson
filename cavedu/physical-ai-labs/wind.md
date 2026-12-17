@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — 虛擬風洞
 | `流體力學` | [CFD 氣流模擬](air.md) | 切換顯示「溫度純量」進入廠房熱流模式，或挑戰 Photo-to-CFD 照片虛擬風洞。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[BOSON 與 Arduino 氣壓／流速感測實作套件 ↗](https://robotkingdom.com.tw/products/?q=BOSON)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=感測器)
+- **實作搭配說明**：從虛擬風洞尾流觀測延伸到實體感測數據採集。

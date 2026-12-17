@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — Wonik Allegro 官方 16-DOF 靈巧手＋手勢
 | `開麥互動` | [4 機器人節拍派對 (SO-101/Go2/MicroDuck)](beat_party.md) | 點進單一機種專屬實驗室（SO-101 / MicroDuck / Go2 / Allegro）深入調參。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[Amazing Hand 開源靈巧手與手掌開發套件 ↗](https://robotkingdom.com.tw/products/?q=Amazing+Hand)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=機械手)
+- **實作搭配說明**：開源多自由度機器手掌套件，適合手勢遙操作與靈巧抓取教學。

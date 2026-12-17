@@ -52,3 +52,9 @@ CAVEDU Physical AI Playground — 文字生成模擬世界
 | `數位孿生` | [AI 智慧工廠](factory.md) | 搭配廠房熱流數位孿生與工業機械手臂工作室，完整規劃智慧產線。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[ROS 2 自主移動機器人 (AMR) 開發平台 ↗](https://robotkingdom.com.tw/products/?q=ROS2)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=Jetson+Orin)
+- **實作搭配說明**：將文字生成的倉庫路徑規劃部署至 Jetson 邊緣運算行動車。

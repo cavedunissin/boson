@@ -57,3 +57,9 @@ CAVEDU Physical AI Playground — Interactive Lab #01：Physics & Collision
 | `SimReady 標準` | [NVIDIA 5-Step SimReady 管線](simready_pipeline.md) | 把校準好的資產放進 LeIsaac 策略評估或 XLeRobot 居家場景測試抓取！ |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[BOSON 科學與物理探究電子積木套件 ↗](https://robotkingdom.com.tw/products/?q=BOSON)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=感測器)
+- **實作搭配說明**：免焊接隨插即用，適合搭配物理碰撞與基礎機電控制課堂教學。

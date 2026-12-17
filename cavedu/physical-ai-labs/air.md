@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — CFD 氣流模擬
 | `影像轉 CFD` | [Photo-to-CFD 照片到虛擬風洞](photo.md) | 也可以挑戰 3D 資產的 NVIDIA 5-Step SimReady 管線，把模型變成機器人資產。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[溫溼度／氣壓／風速環境感測與開發板套件 ↗](https://robotkingdom.com.tw/products/?q=溫溼度)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=感測器)
+- **實作搭配說明**：將二維流體模擬延伸至真實教室／實驗室氣流與環境監測。

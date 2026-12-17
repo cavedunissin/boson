@@ -63,3 +63,9 @@ CAVEDU Physical AI Playground — Gemini Robotics 具身推理 3D 展示廳
 | `第一人稱雙臂` | [XLeRobot 第一人稱雙手居家互動](xlerobot.md) | 了解背後的 LeRobot EnvHub × LeIsaac 策略評估與真機 WebSocket 串接。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[SO-ARM101 AI 手臂 ＋ Jetson Orin 具身推理套件 ↗](https://robotkingdom.com.tw/product/woworobo-so-arm101-ai-arm-kit-pro-3d-assembly/)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=Jetson+Orin)
+- **實作搭配說明**：將 Gemini Robotics-ER 空間推理結果直接部署至實體 SO-ARM101 機械臂。

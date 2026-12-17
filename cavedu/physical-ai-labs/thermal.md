@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — 廠房熱流數位孿生原型
 | `數位孿生` | [AI 智慧工廠](factory.md) | 搭配廠房熱流數位孿生與工業機械手臂工作室，完整規劃智慧產線。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[AIoT 溫度／紅外測溫與風扇散熱控制套件 ↗](https://robotkingdom.com.tw/products/?q=溫度)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=BOSON)
+- **實作搭配說明**：搭配 MLX90614 紅外線測溫與風扇模組，打造真實熱流數位孿生。

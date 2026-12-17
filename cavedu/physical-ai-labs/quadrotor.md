@@ -55,3 +55,9 @@ CAVEDU Physical AI Playground — 3D 四軸無人機風場抗干擾與穿環競�
 | `自主導航` | [SLAM 建圖探索](slam.md) | 取得環境地圖後，試試用群體智慧 (Fleet) 讓多台機器人同時避讓穿梭。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[飛控感測（IMU / 氣壓計 / 光流）與無線通訊模組 ↗](https://robotkingdom.com.tw/products/?q=陀螺儀)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=感測器)
+- **實作搭配說明**：實作空間姿態估測與抗風干擾演算法的實體感測器選購。

@@ -63,3 +63,9 @@ CAVEDU Physical AI Playground — Pollen MicroDuck 官方 3D 雙足模擬器
 | `具身 VLM` | [Gemini Robotics 具身推理展示廳](gemini.md) | 對比 Meta V-JEPA 2 × NVIDIA Cosmos 世界模型與 Skild S1 少樣本適應！ |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[NVIDIA Jetson Orin Nano Super & 機器人開發套件 ↗](https://robotkingdom.com.tw/products/?q=Jetson+Orin)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=伺服馬達)
+- **實作搭配說明**：提供 67 TOPS AI 算力與高扭力伺服機，適合雙足機器人與強化學習邊緣部署。

@@ -42,3 +42,9 @@ CAVEDU Physical AI Playground — SO-101 × Go2 × MicroDuck × Allegro 機器�
 | `第一人稱雙臂` | [XLeRobot 第一人稱雙手居家互動](xlerobot.md) | 了解背後的 LeRobot EnvHub × LeIsaac 策略評估與真機 WebSocket 串接。 |
 
 - 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+
+## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
+
+- **推薦硬體套件**：[SO-ARM101 × Jetson 機器人互動展演套件 ↗](https://robotkingdom.com.tw/product/woworobo-so-arm101-ai-arm-kit-pro-3d-assembly/)
+- **更多相關商品**：[前往 RobotKingdom 機器人王國搜尋相關套件 ↗](https://robotkingdom.com.tw/products/?q=機器人)
+- **實作搭配說明**：打造結合音樂節奏與多機聯動的 Physical AI 展演舞台。
