@@ -42,6 +42,7 @@
     * [LeRobot EnvHub × NVIDIA LeIsaac 策略評估工作室](physical-ai-labs/leisaac.md)
     * [World Models 工作室（Meta V-JEPA 2 × NVIDIA Cosmos）](physical-ai-labs/world_models.md)
     * [256 隻小鴨 GPU 平行強化學習視覺牆（Reward Hacking）](physical-ai-labs/parallel_rl.md)
+    * [NanoOWL × NanoSAM：視覺感知到物理抓取實驗室](physical-ai-labs/perception_grasp.md)
   * [🏭 模擬與多代理（5 Labs）](physical-ai-labs/simulation.md)
     * [文字生成模擬世界](physical-ai-labs/world.md)
     * [SimReady 資產工作室](physical-ai-labs/asset.md)
