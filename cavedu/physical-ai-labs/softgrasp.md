@@ -41,15 +41,15 @@ CAVEDU Physical AI Playground — Interactive Lab #02：Soft Body 草莓抓取
 7. 觀察與調整：**接觸負荷熱圖判讀**，記錄參數變化前後的指標差異。
 8. 觀察與調整：**比較全部夾爪的安全區間**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Position Based Dynamics](https://doi.org/10.1016/j.jvcir.2007.01.005) — *Müller et al. · J. Visual Comm. Image Rep. 2007*
 - [Soft Robotic Grippers](https://doi.org/10.1002/adma.201707035) — *Shintake et al. · Advanced Materials 2018*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[機器人相關教學](https://blog.cavedu.com/?s=robot)
-- 官方文件：[Isaac Lab 延伸學習](https://isaac-sim.github.io/IsaacLab/main/)
+- 原廠文件：[Isaac Lab 延伸學習](https://isaac-sim.github.io/IsaacLab/main/)
 - [MuJoCo Deformable Objects](https://mujoco.readthedocs.io/en/stable/modeling.html#deformable-objects)
 - [Harvard Soft Robotics Toolkit](https://softroboticstoolkit.com/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

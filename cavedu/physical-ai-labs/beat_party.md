@@ -2,7 +2,7 @@
 
 > **領域分類**：跨形態互動展演 ｜ **技術標籤**：`4 Real Robots` `Web Audio Synth` `Mic FFT Sync`
 
-四台官方真實 3D 機器人同台霓虹派對！內建 Web Audio 合成節拍器與現場麥克風 FFT 音樂同步，跟隨 BPM 即時點頭、踏步、揮爪與 3D 頻譜柱共舞——演講開場神物。
+四台原廠真實 3D 機器人同台霓虹派對！內建 Web Audio 合成節拍器與現場麥克風 FFT 音樂同步，跟隨 BPM 即時點頭、踏步、揮爪與 3D 頻譜柱共舞——演講開場神物。
 
 ## 即時互動實驗（GitBook 內嵌）
 
@@ -15,20 +15,20 @@ CAVEDU Physical AI Playground — SO-101 × Go2 × MicroDuck × Allegro 機器�
 
 ## 核心技術與物理原理
 
-- 技術模組：Three.js PBR、SO-101/Go2/MicroDuck/Allegro 官方模型、Web Audio 合成器、即時麥克風 FFT
+- 技術模組：Three.js PBR、SO-101/Go2/MicroDuck/Allegro 原廠模型、Web Audio 合成器、即時麥克風 FFT
 
 ## 動手操作與課堂觀察題
 
 1. 觀察與調整：**多形態機器人節拍同步編排**，記錄參數變化前後的指標差異。
 2. 觀察與調整：**BPM 速度與關節反應延遲**，記錄參數變化前後的指標差異。
 3. 觀察與調整：**Web Audio 合成節拍 vs 現場麥克風 FFT 頻譜**，記錄參數變化前後的指標差異。
-4. 觀察與調整：**四台官方開源模型同台渲染效能**，記錄參數變化前後的指標差異。
+4. 觀察與調整：**四台原廠開源模型同台渲染效能**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[CAVEDU 機器人互動展演教學](https://blog.cavedu.com/?s=robot)
-- 官方文件：[Google DeepMind MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie)
+- 原廠文件：[Google DeepMind MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
 
 ## 延伸閱讀：我還可以做什麼

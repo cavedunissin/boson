@@ -1,13 +1,13 @@
-# Unitree Go2 官方 3D 步態與抗推擠實驗室
+# Unitree Go2 原廠 3D 步態與抗推擠實驗室
 
 > **領域分類**：四足運動控制 ｜ **技術標籤**：`Unitree Go2 OBJ` `12-DOF IK` `Trot / Bound`
 
-載入 MuJoCo Menagerie 官方 Unitree Go2 3D 網格：切換 Trot / Walk / Bound 步態、斜坡與階梯越障、側向推擠恢復與即時四足接觸相位圖。
+載入 MuJoCo Menagerie 原廠 Unitree Go2 3D 網格：切換 Trot / Walk / Bound 步態、斜坡與階梯越障、側向推擠恢復與即時四足接觸相位圖。
 
 ## 即時互動實驗（GitBook 內嵌）
 
 {% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/quadruped.html?embed=1" %}
-CAVEDU Physical AI Playground — Unitree Go2 官方 3D 步態與抗推擠實驗室
+CAVEDU Physical AI Playground — Unitree Go2 原廠 3D 步態與抗推擠實驗室
 {% endembed %}
 
 - **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/quadruped.html](https://cavedunissin.github.io/cavedu-physical-ai-playground/quadruped.html)
@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — Unitree Go2 官方 3D 步態與抗推擠實驗
 5. 觀察與調整：**軀幹高度與穩定裕度**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**RL 策略 vs 傳統步態控制器**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Dynamic Locomotion in the MIT Cheetah 3 Through Convex Model-Predictive Control](https://doi.org/10.1109/IROS.2018.8594448) — *Di Carlo et al. · IROS 2018*
 - [Learning Quadrupedal Locomotion over Challenging Terrain](https://arxiv.org/abs/2010.11251) — *Lee et al. · Science Robotics 2020*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[四足機器人與強化學習](https://blog.cavedu.com/?s=Isaac+Lab)
-- 官方文件：[Isaac Lab 四足強化學習](https://isaac-sim.github.io/IsaacLab/main/)
+- 原廠文件：[Isaac Lab 四足強化學習](https://isaac-sim.github.io/IsaacLab/main/)
 - [ETH RSL legged_gym](https://github.com/leggedrobotics/legged_gym)
 - [MuJoCo Menagerie Unitree Go2](https://github.com/google-deepmind/mujoco_menagerie/tree/main/unitree_go2)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

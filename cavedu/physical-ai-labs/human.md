@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 人形機器人實驗
 5. 觀察與調整：**中立姿勢基準量測**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**組合姿勢的平衡判定**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Zero-Moment Point — Thirty Five Years of its Life](https://doi.org/10.1142/S0219843604000083) — *Vukobratović & Borovac · IJHR 2004*
 - [Biped Walking Pattern Generation by using Preview Control of Zero-Moment Point](https://doi.org/10.1109/ROBOT.2003.1241826) — *Kajita et al. · ICRA 2003*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[CAD／URDF 與物理設定](https://blog.cavedu.com/2026/11/14/isaac-sim-cad-urdf-physics-pitfalls/)
-- 官方文件：[人形機器人 USD 設定](https://docs.isaacsim.omniverse.nvidia.com/latest/robot_setup_tutorials/tutorial_humanoid_workflow_prepare_usd.html)
+- 原廠文件：[人形機器人 USD 設定](https://docs.isaacsim.omniverse.nvidia.com/latest/robot_setup_tutorials/tutorial_humanoid_workflow_prepare_usd.html)
 - [MuJoCo Menagerie Humanoid Models](https://github.com/google-deepmind/mujoco_menagerie)
 - [Pinocchio Rigid Body Dynamics](https://github.com/stack-of-tasks/pinocchio)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 機器人學習競技場
 5. 觀察與調整：**高探索率下的路徑效率**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**學習率過大造成的震盪**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Q-learning](https://doi.org/10.1007/BF00992698) — *Watkins & Dayan · Machine Learning 1992*
 - [Proximal Policy Optimization Algorithms (PPO)](https://arxiv.org/abs/1707.06347) — *Schulman et al. · arXiv 2017*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[SO-101 虛實整合課程](https://blog.cavedu.com/2026/04/25/nvidia-so101-sim2real/)
-- 官方文件：[Isaac Lab 強化學習](https://isaac-sim.github.io/IsaacLab/main/source/concepts/reinforcement_learning.html)
+- 原廠文件：[Isaac Lab 強化學習](https://isaac-sim.github.io/IsaacLab/main/source/concepts/reinforcement_learning.html)
 - [Sutton & Barto: Reinforcement Learning (2nd Ed.)](http://incompleteideas.net/book/the-book-2nd.html)
 - [Farama Gymnasium](https://gymnasium.farama.org/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

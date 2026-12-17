@@ -2,7 +2,7 @@
 
 > **領域分類**：雲端策略評估 ｜ **技術標籤**：`LeRobot EnvHub` `LeIsaac` `ACT / SmolVLA / GR00T`
 
-搭載官方 SO-101 3D STL 與 Front/Wrist 即時雙鏡頭：切換 3 種 LeIsaac 任務與 4 種策略（ACT / Diffusion / SmolVLA / GR00T N1.5），一鍵執行 10 回合基準評估與複製 lerobot-eval 指令。
+搭載原廠 SO-101 3D STL 與 Front/Wrist 即時雙鏡頭：切換 3 種 LeIsaac 任務與 4 種策略（ACT / Diffusion / SmolVLA / GR00T N1.5），一鍵執行 10 回合基準評估與複製 lerobot-eval 指令。
 
 ## 即時互動實驗（GitBook 內嵌）
 
@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — LeRobot EnvHub × NVIDIA LeIsaac 策略評估�
 5. 觀察與調整：**低成本 SO-101 模擬與實體關節對齊**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**資料集回合數與策略泛化曲線**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Orbit: A Unified Simulation Framework for Interactive Robot Learning Environments](https://arxiv.org/abs/2301.04195) — *Mittal et al. · IEEE RA-L 2023*
 - [SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics](https://arxiv.org/abs/2506.01844) — *Shukor et al. · arXiv 2025*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[SO-101 虛實整合與 LeRobot 教學](https://blog.cavedu.com/2026/04/25/nvidia-so101-sim2real/)
-- 官方文件：[HuggingFace LeRobot EnvHub × LeIsaac](https://huggingface.co/docs/lerobot/en/envhub_leisaac)
+- 原廠文件：[HuggingFace LeRobot EnvHub × LeIsaac](https://huggingface.co/docs/lerobot/en/envhub_leisaac)
 - [Lightwheel LeIsaac](https://github.com/LightwheelAI/leisaac)
 - [Hugging Face LeRobot](https://github.com/huggingface/lerobot)
 - [NVIDIA Isaac Lab](https://github.com/isaac-sim/IsaacLab)

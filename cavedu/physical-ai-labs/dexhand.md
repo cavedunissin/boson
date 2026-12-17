@@ -1,13 +1,13 @@
-# Wonik Allegro 官方 16-DOF 靈巧手＋手勢遙操作
+# Wonik Allegro 原廠 16-DOF 靈巧手＋手勢遙操作
 
 > **領域分類**：靈巧手操作 ｜ **技術標籤**：`Allegro STL` `MediaPipe 21pt` `Friction Cone`
 
-載入 MuJoCo Menagerie 官方 Wonik Allegro Hand STL：MediaPipe 21 點即時手指重定向遙操作、自動三軸翻轉與 3D 庫侖摩擦錐視覺化。
+載入 MuJoCo Menagerie 原廠 Wonik Allegro Hand STL：MediaPipe 21 點即時手指重定向遙操作、自動三軸翻轉與 3D 庫侖摩擦錐視覺化。
 
 ## 即時互動實驗（GitBook 內嵌）
 
 {% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/dexterous-hand.html?embed=1" %}
-CAVEDU Physical AI Playground — Wonik Allegro 官方 16-DOF 靈巧手＋手勢遙操作
+CAVEDU Physical AI Playground — Wonik Allegro 原廠 16-DOF 靈巧手＋手勢遙操作
 {% endembed %}
 
 - **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/dexterous-hand.html](https://cavedunissin.github.io/cavedu-physical-ai-playground/dexterous-hand.html)
@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — Wonik Allegro 官方 16-DOF 靈巧手＋手勢
 5. 觀察與調整：**視覺-本體感受在手操作策略**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**不同物體幾何形狀的泛化能力**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Learning Dexterous In-Hand Manipulation](https://arxiv.org/abs/1808.00177) — *OpenAI et al. · IJRR 2020*
 - [Visual Dexterity: In-Hand Reorientation of Novel and Complex Object Shapes](https://arxiv.org/abs/2211.11744) — *Chen et al. · Science Robotics 2023*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[靈巧手與抓取控制教學](https://blog.cavedu.com/?s=Isaac+Lab)
-- 官方文件：[Isaac Lab 靈巧手操作](https://isaac-sim.github.io/IsaacLab/main/)
+- 原廠文件：[Isaac Lab 靈巧手操作](https://isaac-sim.github.io/IsaacLab/main/)
 - [LEAP Hand Open-Source Dexterous Hand](https://github.com/leap-hand/LEAP_Hand_Sim)
 - [MuJoCo Menagerie Shadow Hand](https://github.com/google-deepmind/mujoco_menagerie/tree/main/shadow_hand)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

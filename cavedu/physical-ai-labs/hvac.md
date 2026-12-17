@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 空調配置比較
 5. 觀察與調整：**比較左右送風配置按鈕**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**入口速度與混合效果**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Fifty Years of CFD for Room Air Distribution](https://doi.org/10.1016/j.buildenv.2015.02.035) — *Peter V. Nielsen · Building and Environment 2015*
 - [Ventilation Performance Prediction for Buildings: A Method Overview and Recent Applications](https://doi.org/10.1016/j.buildenv.2008.05.025) — *Qingyan Chen · Building and Environment 2009*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[PhysicsNeMo 相關文章搜尋](https://blog.cavedu.com/?s=PhysicsNeMo)
-- 官方文件：[PhysicsNeMo 官方文件](https://docs.nvidia.com/physicsnemo/latest/)
+- 原廠文件：[PhysicsNeMo 原廠文件](https://docs.nvidia.com/physicsnemo/latest/)
 - [ASHRAE Standards & Guidelines](https://www.ashrae.org/technical-resources/standards-and-guidelines)
 - [OpenFOAM Official Site](https://www.openfoam.com/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

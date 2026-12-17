@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 虛擬風洞
 5. 觀察與調整：**流速顯示判讀尾流**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**黏度提高後的流場穩定**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Vortex Dynamics in the Cylinder Wake](https://doi.org/10.1146/annurev.fluid.28.1.477) — *C. H. K. Williamson · Annual Review of Fluid Mechanics 1996*
 - [On the Development of Turbulent Wakes from Vortex Streets](https://ntrs.nasa.gov/citations/19930092205) — *Anatol Roshko · NACA Report 1191 (1954)*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[PhysicsNeMo 相關文章搜尋](https://blog.cavedu.com/?s=PhysicsNeMo)
-- 官方文件：[PhysicsNeMo 官方文件](https://docs.nvidia.com/physicsnemo/latest/)
+- 原廠文件：[PhysicsNeMo 原廠文件](https://docs.nvidia.com/physicsnemo/latest/)
 - [NASA Glenn Beginner's Guide to Aerodynamics](https://www.grc.nasa.gov/www/k-12/airplane/bga.html)
 - [OpenLB Examples](https://www.openlb.net/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

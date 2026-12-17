@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 雙臂協作（Bi-SO-101 / ALOHA）物體交�
 5. 觀察與調整：**非對稱輔助固定與精細操作**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**主從遙操作示範資料品質**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware (ALOHA / ACT)](https://arxiv.org/abs/2304.13705) — *Zhao et al. · RSS 2023*
 - [Mobile ALOHA: Learning Bimanual Mobile Manipulation with Low-Cost Whole-Body Teleoperation](https://arxiv.org/abs/2401.02117) — *Fu, Zhao & Finn · CoRL 2024*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[SO-101 雙臂與模仿學習](https://blog.cavedu.com/?s=SO-101)
-- 官方文件：[Isaac Lab 雙臂操作任務](https://isaac-sim.github.io/IsaacLab/main/)
+- 原廠文件：[Isaac Lab 雙臂操作任務](https://isaac-sim.github.io/IsaacLab/main/)
 - [Stanford ALOHA / ACT Repo](https://github.com/tonyzhaozh/act)
 - [Hugging Face LeRobot](https://github.com/huggingface/lerobot)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

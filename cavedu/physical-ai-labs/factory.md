@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — AI 智慧工廠
 5. 觀察與調整：**派工策略與完成任務數**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**故障下最短佇列的優勢**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [A Proof for the Queuing Formula: L = λW](https://doi.org/10.1287/opre.9.3.383) — *John D. C. Little · Operations Research 1961*
 - [Discrete-Event System Simulation (5th Ed.)](https://www.pearson.com/en-us/subject-catalog/p/discrete-event-system-simulation/P200000003344) — *Banks et al. · Pearson 2010*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[SimReady 倉儲場景](https://blog.cavedu.com/2026/11/09/simready-central-isaac-sim-tutorial/)
-- 官方文件：[Isaac Sim 場景式合成資料](https://docs.isaacsim.omniverse.nvidia.com/latest/replicator_tutorials/tutorial_replicator_scene_based_sdg.html)
+- 原廠文件：[Isaac Sim 場景式合成資料](https://docs.isaacsim.omniverse.nvidia.com/latest/replicator_tutorials/tutorial_replicator_scene_based_sdg.html)
 - [SimPy Discrete-Event Simulation](https://simpy.readthedocs.io/)
 - [NVIDIA Omniverse Industrial Digital Twins](https://www.nvidia.com/en-us/omniverse/solutions/digital-twins/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

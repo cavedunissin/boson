@@ -33,15 +33,15 @@ CAVEDU Physical AI Playground — Interactive Lab #01：Physics & Collision
 7. 觀察與調整：**五種形狀的碰撞體線框差異**，記錄參數變化前後的指標差異。
 8. 觀察與調整：**放開夾爪後的落回行為**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Real-Time Collision Detection](https://doi.org/10.1016/B978-1-55860-732-3.X5000-8) — *Christer Ericson · Morgan Kaufmann 2004*
 - [MuJoCo: A physics engine for model-based control](https://doi.org/10.1109/IROS.2012.6386109) — *Todorov, Erez & Tassa · IROS 2012*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[CAVEDU Interactive Lab #01 文章](https://blog.cavedu.com/2026/12/10/cavedu-interactive-lab-01-physics-collision/)
-- 官方文件：[Isaac Sim 官方文件](https://docs.isaacsim.omniverse.nvidia.com/latest/index.html)
+- 原廠文件：[Isaac Sim 原廠文件](https://docs.isaacsim.omniverse.nvidia.com/latest/index.html)
 - [Rapier Colliders Documentation](https://rapier.rs/docs/user_guides/javascript/colliders)
 - [MuJoCo Contact & Friction Model](https://mujoco.readthedocs.io/en/stable/computation/index.html#contact)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

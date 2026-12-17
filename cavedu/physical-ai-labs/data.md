@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 合成資料工廠
 5. 觀察與調整：**匯出 PNG 與 JSON 標註核對**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**物件數上限時的遮擋**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World](https://arxiv.org/abs/1703.06907) — *Tobin et al. · IROS 2017*
 - [Training Deep Networks with Synthetic Data: Bridging the Reality Gap by Domain Randomization](https://arxiv.org/abs/1804.06516) — *Tremblay et al. · CVPRW 2018*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[NVIDIA Isaac 機器人實作坊](https://blog.cavedu.com/2025/12/22/nvidia-dli-isaac-robotics-workshop/)
-- 官方文件：[Isaac Sim Replicator 合成資料](https://docs.isaacsim.omniverse.nvidia.com/latest/replicator_tutorials/index.html)
+- 原廠文件：[Isaac Sim Replicator 合成資料](https://docs.isaacsim.omniverse.nvidia.com/latest/replicator_tutorials/index.html)
 - [NVIDIA Omniverse Replicator](https://docs.omniverse.nvidia.com/extensions/latest/ext_replicator.html)
 - [COCO Dataset Format](https://cocodataset.org/#format-data)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

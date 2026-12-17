@@ -28,15 +28,15 @@ CAVEDU Physical AI Playground — SimReady 資產工作室
 2. 觀察與調整：**不同材質的滑動距離**，記錄參數變化前後的指標差異。
 3. 觀察與調整：**機器人推動物體時的碰撞反應**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Approximate Convex Decomposition for 3D Meshes with Collision-Aware Concavity and Tree Search (CoACD)](https://arxiv.org/abs/2205.02961) — *Wei et al. · ACM TOG / SIGGRAPH 2022*
 - [Orbit: A Unified Simulation Framework for Interactive Robot Learning Environments](https://arxiv.org/abs/2301.04195) — *Mittal et al. · IEEE RA-L 2023*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[碰撞與摩擦力設定教學](https://blog.cavedu.com/2026/11/18/isaac-simready-physics-authoring/)
-- 官方文件：[機器人剛體與碰撞設定](https://docs.isaacsim.omniverse.nvidia.com/6.0.1/robot_setup_tutorials/tutorial_intro_assemble_robot.html)
+- 原廠文件：[機器人剛體與碰撞設定](https://docs.isaacsim.omniverse.nvidia.com/6.0.1/robot_setup_tutorials/tutorial_intro_assemble_robot.html)
 - [NVIDIA SimReady Assets Documentation](https://docs.omniverse.nvidia.com/simready/latest/index.html)
 - [Rapier Physics Engine Docs](https://rapier.rs/docs/)
 - [Three.js Documentation](https://threejs.org/docs/)

@@ -1,13 +1,13 @@
-# Pollen MicroDuck 官方 3D 雙足模擬器
+# Pollen MicroDuck 原廠 3D 雙足模擬器
 
 > **領域分類**：雙足步態與平衡 ｜ **技術標籤**：`Pollen GLB` `Bipedal IK` `CoM / ZMP`
 
-載入 Pollen Robotics 官方 MicroDuck 3D 網格與運動學結構：WASD 行走轉向、天線與頭部表情、支撐多邊形與「推一下」抗干擾恢復。
+載入 Pollen Robotics 原廠 MicroDuck 3D 網格與運動學結構：WASD 行走轉向、天線與頭部表情、支撐多邊形與「推一下」抗干擾恢復。
 
 ## 即時互動實驗（GitBook 內嵌）
 
 {% embed url="https://cavedunissin.github.io/cavedu-physical-ai-playground/microduck.html?embed=1" %}
-CAVEDU Physical AI Playground — Pollen MicroDuck 官方 3D 雙足模擬器
+CAVEDU Physical AI Playground — Pollen MicroDuck 原廠 3D 雙足模擬器
 {% endembed %}
 
 - **全螢幕開啟**：[https://cavedunissin.github.io/cavedu-physical-ai-playground/microduck.html](https://cavedunissin.github.io/cavedu-physical-ai-playground/microduck.html)
@@ -39,15 +39,15 @@ CAVEDU Physical AI Playground — Pollen MicroDuck 官方 3D 雙足模擬器
 5. 觀察與調整：**左右轉向偏航控制**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**策略推理頻率與 Sim2Real 表現**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Design and Control of a Bipedal Robotic Character](https://arxiv.org/abs/2402.07855) — *Grandia et al. (Disney Research) · ICRA 2024*
 - [Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning](https://arxiv.org/abs/2109.11978) — *Rudin et al. · CoRL 2022*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[雙足與人形機器人教學](https://blog.cavedu.com/?s=robot)
-- 官方文件：[Isaac Lab 雙足步態訓練](https://isaac-sim.github.io/IsaacLab/main/)
+- 原廠文件：[Isaac Lab 雙足步態訓練](https://isaac-sim.github.io/IsaacLab/main/)
 - [Open Duck Mini Official Repo](https://github.com/apirrone/Open_Duck_Mini)
 - [MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

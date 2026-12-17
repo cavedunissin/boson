@@ -39,15 +39,15 @@ CAVEDU Physical AI Playground — Gemini Robotics 具身推理 3D 展示廳
 5. 觀察與調整：**高層語意規劃與底層動作控制協作**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**安全約束與操作邊界檢核**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Gemini Robotics: Bringing AI into the Physical World](https://arxiv.org/abs/2503.20020) — *Gemini Robotics Team (Google DeepMind) · arXiv 2025*
 - [PaLM-E: An Embodied Multimodal Language Model](https://arxiv.org/abs/2303.03378) — *Driess et al. · ICML 2023*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[Gemini 與 Physical AI 教學](https://blog.cavedu.com/?s=Gemini)
-- 官方文件：[Google DeepMind Gemini Robotics](https://deepmind.google/models/gemini-robotics/)
+- 原廠文件：[Google DeepMind Gemini Robotics](https://deepmind.google/models/gemini-robotics/)
 - [Google DeepMind Gemini Robotics](https://deepmind.google/discover/blog/gemini-robotics-brings-ai-into-the-physical-world/)
 - [Gemini API Robotics Overview](https://ai.google.dev/gemini-api/docs/robotics-overview)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

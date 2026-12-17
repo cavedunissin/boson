@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 廠房熱流數位孿生原型
 5. 觀察與調整：**左右送風側的差異**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**溫度純量顯示判讀**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [A Novel Thermal Model for the Lattice Boltzmann Method in Incompressible Limit](https://doi.org/10.1006/jcph.1998.6057) — *He, Chen & Doolen · J. Comput. Phys. 1998*
 - [Numerical Heat Transfer and Fluid Flow](https://doi.org/10.1201/9781482234213) — *Suhas V. Patankar · CRC Press 1980*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[PhysicsNeMo 相關文章搜尋](https://blog.cavedu.com/?s=PhysicsNeMo)
-- 官方文件：[PhysicsNeMo 官方文件](https://docs.nvidia.com/physicsnemo/latest/)
+- 原廠文件：[PhysicsNeMo 原廠文件](https://docs.nvidia.com/physicsnemo/latest/)
 - [OpenFOAM Heat Transfer Solvers](https://www.openfoam.com/documentation/guides/latest/doc/guide-applications-solvers-heat-transfer.html)
 - [NVIDIA PhysicsNeMo (Modulus)](https://developer.nvidia.com/physicsnemo)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

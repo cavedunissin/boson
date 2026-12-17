@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — NVIDIA 5-Step SimReady 資產自動化管線
 5. 觀察與調整：**PBR 材質與多光環境一致性**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**資產靜態與物理掉落審核測試**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Approximate Convex Decomposition for 3D Meshes with Collision-Aware Concavity and Tree Search (CoACD)](https://arxiv.org/abs/2205.02961) — *Wei et al. · ACM TOG / SIGGRAPH 2022*
 - [Isaac Gym: High Performance GPU-Based Physics Simulation For Robot Learning](https://arxiv.org/abs/2108.10470) — *Makoviychuk et al. · NeurIPS 2021*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[GPT-6 Astra × NVIDIA SimReady 實作教學](https://blog.cavedu.com/2026/11/11/gpt-6-astra-nvidia-simready-tutorial/)
-- 官方文件：[NVIDIA 5-Step SimReady Assets Blog](https://developer.nvidia.com/blog/5-steps-to-create-simready-assets-for-robotics-with-frontier-ai-models/)
+- 原廠文件：[NVIDIA 5-Step SimReady Assets Blog](https://developer.nvidia.com/blog/5-steps-to-create-simready-assets-for-robotics-with-frontier-ai-models/)
 - [CoACD Official Repository](https://github.com/SarahWeiii/CoACD)
 - [OpenUSD Documentation](https://openusd.org/release/index.html)
 - [NVIDIA SimReady Specification](https://docs.omniverse.nvidia.com/simready/latest/index.html)

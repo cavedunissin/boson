@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 機械手臂操作實驗
 5. 觀察與調整：**連桿總長與目標誤差**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**短連桿造成的不可達區域**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Robotics: Modelling, Planning and Control](https://doi.org/10.1007/978-1-84628-642-1) — *Siciliano et al. · Springer 2009*
 - [Introduction to Inverse Kinematics with Jacobian Transpose, Pseudoinverse and Damped Least Squares Methods](https://mathweb.ucsd.edu/~sbuss/ResearchWeb/ikmethods/iksurvey.pdf) — *S. R. Buss · UCSD Survey 2004*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[CAD／URDF 到 Isaac Sim](https://blog.cavedu.com/2026/11/14/isaac-sim-cad-urdf-physics-pitfalls/)
-- 官方文件：[機械手臂 URDF 至抓取搬運](https://docs.isaacsim.omniverse.nvidia.com/latest/robot_setup_tutorials/tutorial_manipulator_workflow.html)
+- 原廠文件：[機械手臂 URDF 至抓取搬運](https://docs.isaacsim.omniverse.nvidia.com/latest/robot_setup_tutorials/tutorial_manipulator_workflow.html)
 - [Modern Robotics (Northwestern University)](https://hades.mech.northwestern.edu/index.php/Modern_Robotics)
 - [Robotics Toolbox for Python](https://github.com/petercorke/robotics-toolbox-python)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

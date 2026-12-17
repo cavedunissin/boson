@@ -2,7 +2,7 @@
 
 > **領域分類**：人形機器人與 VLA ｜ **技術標籤**：`Unitree G1` `Apptronik Apollo` `MPC / Helix / E2E`
 
-載入 MuJoCo Menagerie 官方真實人形 3D 網格：單一舞台比較 Whole-Body MPC、Helix 雙系統 VLA（7Hz+200Hz）與端到端視覺神經網路控制架構。
+載入 MuJoCo Menagerie 原廠真實人形 3D 網格：單一舞台比較 Whole-Body MPC、Helix 雙系統 VLA（7Hz+200Hz）與端到端視覺神經網路控制架構。
 
 ## 即時互動實驗（GitBook 內嵌）
 
@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 世界級人形機器人展示館（Unitree G1
 5. 觀察與調整：**關節力矩上限與能耗比較**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**雙系統架構 (System 1 / System 2) 延遲**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [GR00T N1: An Open Foundation Model for Generalist Humanoid Robots](https://arxiv.org/abs/2503.14734) — *NVIDIA GEAR Team · arXiv 2025*
 - [OmniH2O: Universal and Dexterous Human-to-Humanoid Whole-Body Teleoperation and Learning](https://arxiv.org/abs/2406.08858) — *He et al. · CoRL 2024*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[人形機器人與具身 AI 教學](https://blog.cavedu.com/?s=humanoid)
-- 官方文件：[Figure AI / Tesla AI / Boston Dynamics](https://www.figure.ai/)
+- 原廠文件：[Figure AI / Tesla AI / Boston Dynamics](https://www.figure.ai/)
 - [NVIDIA Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T)
 - [Figure AI Helix](https://www.figure.ai/news/helix)
 - [Skild AI](https://www.skild.ai/)

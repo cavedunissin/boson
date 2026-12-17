@@ -2,7 +2,7 @@
 
 > **領域分類**：Foundation Policy ｜ **技術標籤**：`Skild S1` `0/1/3-Shot` `Cross-Attention`
 
-免權重更新（Frozen Backbone）少樣本即時適應：將 1–3 組示範放進 Context Buffer，觀察官方 SO-101 立即學會顏色反轉、高弧避障與堆疊新規則與 Cross-Attention 權重。
+免權重更新（Frozen Backbone）少樣本即時適應：將 1–3 組示範放進 Context Buffer，觀察原廠 SO-101 立即學會顏色反轉、高弧避障與堆疊新規則與 Cross-Attention 權重。
 
 ## 即時互動實驗（GitBook 內嵌）
 
@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — Skild S1 風格：In-Context Learning 少樣�
 5. 觀察與調整：**情境視窗長度與動作一致性**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**提示示範 vs 微調 (Fine-tuning) 比較**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Keypoint Action Tokens Enable In-Context Imitation Learning in Robotics (KAT)](https://arxiv.org/abs/2403.19578) — *Di Palo & Johns · RSS 2024*
 - [In-Context Imitation Learning via Next-Token Prediction (ICRT)](https://arxiv.org/abs/2408.15980) — *Fu et al. · arXiv 2024*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[Foundation Policy 與模仿學習](https://blog.cavedu.com/?s=VLA)
-- 官方文件：[Skild AI S1 In-Context Learning](https://skild.ai/blogs/s1)
+- 原廠文件：[Skild AI S1 In-Context Learning](https://skild.ai/blogs/s1)
 - [ICRT Project Page](https://icrt.dev/)
 - [Open X-Embodiment Dataset](https://robotics-transformer-x.github.io/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 群體智慧
 5. 觀察與調整：**速度與避讓的取捨**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**局部避讓是否保證無碰撞**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Flocks, Herds, and Schools: A Distributed Behavioral Model](https://doi.org/10.1145/37401.37406) — *Craig W. Reynolds · SIGGRAPH 1987*
 - [Reciprocal n-Body Collision Avoidance (ORCA)](https://doi.org/10.1007/978-3-642-19457-3_1) — *van den Berg et al. · ISRR 2011*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[Jetson AMR × ROS 2](https://blog.cavedu.com/2026/02/12/nvidia-jetson-amr-ros/)
-- 官方文件：[Isaac ROS 套件與導航](https://nvidia-isaac-ros.github.io/repositories_and_packages/)
+- 原廠文件：[Isaac ROS 套件與導航](https://nvidia-isaac-ros.github.io/repositories_and_packages/)
 - [RVO2 Library (ORCA)](https://gamma.cs.unc.edu/RVO2/)
 - [Open-RMF (Robotics Middleware Framework)](https://github.com/open-rmf/rmf)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

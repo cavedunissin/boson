@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — GelSight 視觸覺感測與防滑落實驗室
 5. 觀察與調整：**高解析度彈性體變形場**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**視覺與觸覺多模態融合**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [GelSight: High-Resolution Robot Tactile Sensors for Estimating Geometry and Force](https://doi.org/10.3390/s17122762) — *Yuan, Dong & Adelson · Sensors 2017*
 - [DIGIT: A Novel Design for a Low-Cost Compact High-Resolution Tactile Sensor](https://arxiv.org/abs/2005.14679) — *Lambeta et al. · IEEE RA-L 2020*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[機器人感知與感測器教學](https://blog.cavedu.com/?s=robot)
-- 官方文件：[Isaac Sim 觸覺與感測器](https://docs.isaacsim.omniverse.nvidia.com/latest/index.html)
+- 原廠文件：[Isaac Sim 觸覺與感測器](https://docs.isaacsim.omniverse.nvidia.com/latest/index.html)
 - [Meta AI TACTO Tactile Simulator](https://github.com/facebookresearch/tacto)
 - [DIGIT Tactile Sensor](https://digit.ml/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

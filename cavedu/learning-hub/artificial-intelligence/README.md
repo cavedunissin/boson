@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | **Edge AI 入門** | [初學 Jetson Nano 不說 No](../../jetson-nano/README.md) | Jetson Nano 系統映像、影像辨識與 [書籍更新資訊](../../jetson-nano/book-updates.md) |
 | **Jetson Orin** | [EdgeAI Jetson Orin GitHub 資源](https://github.com/cavedunissin/edgeai_jetson_orin) | Orin Nano / NX 邊緣推論與 Docker 部署範例 |
-| **NVIDIA 官方認證** | [NVIDIA DLI 深度學習學院：CAVEDU 認證教育合作夥伴](https://blog.cavedu.com/cavedu-nvidia-dli-certified-education-partner/) | 深度學習、生成式 AI 與 Jetson 官方認證工作坊 |
+| **NVIDIA 原廠認證** | [NVIDIA DLI 深度學習學院：CAVEDU 認證教育合作夥伴](https://blog.cavedu.com/cavedu-nvidia-dli-certified-education-partner/) | 深度學習、生成式 AI 與 Jetson 原廠認證工作坊 |
 | **文章專欄** | [AI 人工智慧文章分類](https://blog.cavedu.com/category/ai-%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7/) · [LLM 文章搜尋](https://blog.cavedu.com/search/?q=LLM) | LLM、RAG、Agent 與電腦視覺實戰教學 |
 
 ## 搭配互動實驗室（AI × 感知與學習 Labs）

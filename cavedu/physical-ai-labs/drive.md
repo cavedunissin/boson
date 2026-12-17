@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 自主駕駛實驗
 5. 觀察與調整：**增益過低的切彎**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**增益過高的左右擺盪**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Implementation of the Pure Pursuit Path Tracking Algorithm](https://www.ri.cmu.edu/publications/implementation-of-the-pure-pursuit-path-tracking-algorithm/) — *R. Craig Coulter · CMU RI 1992*
 - [Autonomous Automobile Trajectory Tracking for Off-Road Driving](https://doi.org/10.1109/ACC.2007.4282788) — *Hoffmann et al. · IEEE ACC 2007*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[Jetson AMR × ROS 2](https://blog.cavedu.com/2026/02/12/nvidia-jetson-amr-ros/)
-- 官方文件：[NVIDIA 自駕模擬](https://developer.nvidia.com/drive/simulation/)
+- 原廠文件：[NVIDIA 自駕模擬](https://developer.nvidia.com/drive/simulation/)
 - [CARLA Autonomous Driving Simulator](https://carla.org/)
 - [Autoware Open-Source Autonomous Driving](https://github.com/autowarefoundation/autoware)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

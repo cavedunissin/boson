@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — Photo-to-CFD 照片到虛擬風洞
 5. 觀察與調整：**假設厚度與近似模型**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**比較角度功能的使用**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Fundamentals of Aerodynamics (6th Ed.)](https://www.mheducation.com/highered/product/fundamentals-aerodynamics-anderson/M9781259129919.html) — *John D. Anderson · McGraw-Hill 2017*
 - [Lattice Boltzmann Method for Fluid Flows](https://doi.org/10.1146/annurev.fluid.30.1.329) — *Chen & Doolen · Annual Review of Fluid Mechanics 1998*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[CFD 相關文章搜尋](https://blog.cavedu.com/?s=CFD)
-- 官方文件：[PhysicsNeMo 官方文件](https://docs.nvidia.com/physicsnemo/latest/)
+- 原廠文件：[PhysicsNeMo 原廠文件](https://docs.nvidia.com/physicsnemo/latest/)
 - [Three.js GLTF / OBJ / STL Loaders](https://threejs.org/docs/#examples/en/loaders/GLTFLoader)
 - [NASA FoilSim Aerodynamics](https://www.grc.nasa.gov/www/k-12/airplane/foil3.html)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

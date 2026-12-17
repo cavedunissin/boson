@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — OpenFOAM 工程案例與 AI 工具鏈
 5. 觀察與調整：**產生 OpenFOAM 案例腳本**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**低速層流範本適用範圍**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [A Tensorial Approach to Computational Continuum Mechanics using Object-Oriented Techniques](https://doi.org/10.1063/1.168744) — *Weller et al. · Computers in Physics 1998*
 - [An Experimental Investigation of the Circumstances Which Determine Whether the Motion of Water Shall Be Direct or Sinuous](https://doi.org/10.1098/rstl.1883.0029) — *Osborne Reynolds · Phil. Trans. R. Soc. 1883*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[相關技術文章搜尋](https://blog.cavedu.com/?s=PhysicsNeMo)
-- 官方文件：[PhysicsNeMo 官方文件](https://docs.nvidia.com/physicsnemo/latest/)
+- 原廠文件：[PhysicsNeMo 原廠文件](https://docs.nvidia.com/physicsnemo/latest/)
 - [OpenFOAM Official User Guide](https://www.openfoam.com/documentation/user-guide)
 - [CFD Direct OpenFOAM v12 Guide](https://doc.cfd.direct/openfoam/user-guide-v12/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

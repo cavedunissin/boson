@@ -18,7 +18,7 @@
 | --- | --- | --- |
 | **低成本開源機械臂** | [SO-101 MuJoCo 動力學](../../physical-ai-labs/so101.md) ｜ [雙臂協作 Bi-SO-101](../../physical-ai-labs/bimanual.md) | MuJoCo WASM、6-DoF MJCF、空中交接 |
 | **第一人稱居家機器人** | [XLeRobot 第一人稱雙手 SO-101 實驗室](../../physical-ai-labs/xlerobot.md) | 頭部攝影機 POV + MediaPipe 雙手 + 6 大居家任務 |
-| **雙足與四足機器人** | [Pollen MicroDuck](../../physical-ai-labs/microduck.md) ｜ [Unitree Go2](../../physical-ai-labs/quadruped.md) | 官方 3D 網格、步態切換與抗推擠恢復 |
+| **雙足與四足機器人** | [Pollen MicroDuck](../../physical-ai-labs/microduck.md) ｜ [Unitree Go2](../../physical-ai-labs/quadruped.md) | 原廠 3D 網格、步態切換與抗推擠恢復 |
 | **靈巧手與人形展示** | [Wonik Allegro 16-DOF](../../physical-ai-labs/dexhand.md) ｜ [人形展示館 G1 / Apollo / H1](../../physical-ai-labs/humanoid_arena.md) | 手勢遙操作與全身平衡控制 |
 | **工業手臂與資料採集** | [工業手臂工作室 UR10e/KUKA/FR3/ABB](../../physical-ai-labs/industrial_arms.md) ｜ [UMI 手持夾爪](../../physical-ai-labs/umi.md) | 跨構型工作空間與示範資料蒐集 |
 | **SimReady 與 Sim2Real** | [NVIDIA 5-Step SimReady 管線](../../physical-ai-labs/simready_pipeline.md) ｜ [Sim2Real 挑戰](../../physical-ai-labs/gap.md) | CoACD 凸分解、PBR 物理材質與物理擾動驗證 |

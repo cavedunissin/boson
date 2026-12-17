@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — CFD 氣流模擬
 5. 觀察與調整：**網格解析度與細節**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**流速顯示 vs 溫度純量顯示**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Lattice Boltzmann Method for Fluid Flows](https://doi.org/10.1146/annurev.fluid.30.1.329) — *Chen & Doolen · Annual Review of Fluid Mechanics 1998*
 - [The Lattice Boltzmann Method: Principles and Practice](https://doi.org/10.1007/978-3-319-44649-3) — *Krüger et al. · Springer 2017*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[PhysicsNeMo 相關文章搜尋](https://blog.cavedu.com/?s=PhysicsNeMo)
-- 官方文件：[PhysicsNeMo 官方文件](https://docs.nvidia.com/physicsnemo/latest/)
+- 原廠文件：[PhysicsNeMo 原廠文件](https://docs.nvidia.com/physicsnemo/latest/)
 - [OpenLB Open-Source LBM](https://www.openlb.net/)
 - [Palabos LBM Library](https://palabos.unige.ch/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

@@ -28,15 +28,15 @@ CAVEDU Physical AI Playground — 文字生成模擬世界
 2. 觀察與調整：**貨架密度與路徑長度**，記錄參數變化前後的指標差異。
 3. 觀察與調整：**新增障礙後是否仍可到達目標**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [A Formal Basis for the Heuristic Determination of Minimum Cost Paths (A*)](https://doi.org/10.1109/TSSC.1968.300136) — *Hart, Nilsson & Raphael · IEEE TSSC 1968*
 - [RoboGen: Towards Unleashing Infinite Data for Automated Robot Learning via Generative Simulation](https://arxiv.org/abs/2311.01455) — *Wang et al. · ICML 2024*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[SimReady Central 倉儲場景教學](https://blog.cavedu.com/2026/11/09/simready-central-isaac-sim-tutorial/)
-- 官方文件：[Isaac Sim 官方文件](https://docs.isaacsim.omniverse.nvidia.com/latest/index.html)
+- 原廠文件：[Isaac Sim 原廠文件](https://docs.isaacsim.omniverse.nvidia.com/latest/index.html)
 - [NVIDIA Isaac Sim](https://developer.nvidia.com/isaac/sim)
 - [Red Blob Games: A* Pathfinding Guide](https://www.redblobgames.com/pathfinding/a-star/introduction.html)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

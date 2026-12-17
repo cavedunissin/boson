@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — MediaPipe 手勢遙操作
 5. 觀察與調整：**夾爪全開 vs 半開抓取**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**攝影機手勢 vs 滑鼠操作差異**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [MediaPipe Hands: On-device Real-time Hand Tracking](https://arxiv.org/abs/2006.10214) — *Zhang et al. · CVPRW 2020*
 - [AnyTeleop: A General Vision-Based Dexterity Robot Teleoperation System](https://arxiv.org/abs/2307.04577) — *Qin et al. · RSS 2023*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[相關技術文章搜尋](https://blog.cavedu.com/?s=SO-101)
-- 官方文件：[Isaac Lab 官方文件](https://isaac-sim.github.io/IsaacLab/main/)
+- 原廠文件：[Isaac Lab 原廠文件](https://isaac-sim.github.io/IsaacLab/main/)
 - [Google AI Edge MediaPipe Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker)
 - [Dex-Retargeting (AnyTeleop)](https://github.com/dexsuite/dex-retargeting)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

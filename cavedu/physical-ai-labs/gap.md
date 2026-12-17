@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — Sim2Real 挑戰
 5. 觀察與調整：**目標高度與誤差比較**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**增益提高是否縮小 Sim2Real 差距**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Sim-to-Real Transfer of Robotic Control with Dynamics Randomization](https://arxiv.org/abs/1710.06537) — *Peng et al. · ICRA 2018*
 - [Sim-to-Real Transfer in Deep Reinforcement Learning for Robotics: a Survey](https://arxiv.org/abs/2009.13303) — *Zhao, Queralta & Westerlund · IEEE SSCI 2020*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[SO-101 Sim-to-Real 實作](https://blog.cavedu.com/2026/11/25/post-1795575330)
-- 官方文件：[Isaac Lab Sim2Real 訓練](https://isaac-sim.github.io/IsaacLab/develop/source/policy_deployment/04_reach/reach_policy.html)
+- 原廠文件：[Isaac Lab Sim2Real 訓練](https://isaac-sim.github.io/IsaacLab/develop/source/policy_deployment/04_reach/reach_policy.html)
 - [NVIDIA Isaac Lab](https://isaac-sim.github.io/IsaacLab/)
 - [MuJoCo Playground](https://playground.mujoco.org/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

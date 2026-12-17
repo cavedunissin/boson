@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — UMI 手持夾爪資料蒐集與遙操作實驗
 5. 觀察與調整：**資料集規模與跨場景零樣本遷移**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**延遲補償與動作推論頻率**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Universal Manipulation Interface: In-The-Wild Robot Teaching Without In-The-Wild Robots](https://arxiv.org/abs/2402.10329) — *Chi et al. · RSS 2024*
 - [Diffusion Policy: Visuomotor Policy Learning via Action Diffusion](https://arxiv.org/abs/2303.04137) — *Chi et al. · RSS 2023*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[UMI 與模仿學習資料蒐集](https://blog.cavedu.com/?s=SO-101)
-- 官方文件：[UMI: Universal Manipulation Interface](https://umi-gripper.github.io/)
+- 原廠文件：[UMI: Universal Manipulation Interface](https://umi-gripper.github.io/)
 - [Stanford UMI Official Repo](https://github.com/real-stanford/universal_manipulation_interface)
 - [Diffusion Policy Official Repo](https://github.com/real-stanford/diffusion_policy)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 3D 四軸無人機風場抗干擾與穿環競�
 5. 觀察與調整：**懸停高度與翻滾／俯仰響應**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**高機動航點穿越誤差**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Geometric Tracking Control of a Quadrotor UAV on SE(3)](https://doi.org/10.1109/CDC.2010.5717652) — *Lee, Leok & McClamroch · IEEE CDC 2010*
 - [Champion-level drone racing using deep reinforcement learning (Swift)](https://doi.org/10.1038/s41586-023-06419-4) — *Kaufmann et al. · Nature 2023*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[無人機與飛行控制教學](https://blog.cavedu.com/?s=drone)
-- 官方文件：[Isaac Lab 飛行控制範例](https://isaac-sim.github.io/IsaacLab/main/)
+- 原廠文件：[Isaac Lab 飛行控制範例](https://isaac-sim.github.io/IsaacLab/main/)
 - [UZH RPG Flightmare](https://github.com/uzh-rpg/flightmare)
 - [Crazyswarm2 / Crazyflie](https://imrclab.github.io/crazyswarm2/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

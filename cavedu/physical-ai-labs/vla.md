@@ -31,16 +31,16 @@ CAVEDU Physical AI Playground — VLA 視覺語言動作實驗室
 5. 觀察與調整：**單步執行觀察 action chunk**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**隨機配置後的任務成功率**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [OpenVLA: An Open-Source Vision-Language-Action Model](https://arxiv.org/abs/2406.09246) — *Kim et al. · CoRL 2024*
 - [π0: A Vision-Language-Action Flow Model for General Robot Control](https://arxiv.org/abs/2410.24164) — *Black et al. (Physical Intelligence) · arXiv 2024*
 - [RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control](https://arxiv.org/abs/2307.15818) — *Brohan et al. · CoRL 2023*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[VLA 與機器人學習文章搜尋](https://blog.cavedu.com/?s=VLA)
-- 官方文件：[NVIDIA Isaac GR00T](https://github.com/NVIDIA/Isaac-GR00T)
+- 原廠文件：[NVIDIA Isaac GR00T](https://github.com/NVIDIA/Isaac-GR00T)
 - [OpenVLA Official Repository](https://github.com/openvla/openvla)
 - [Physical Intelligence OpenPI](https://github.com/Physical-Intelligence/openpi)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

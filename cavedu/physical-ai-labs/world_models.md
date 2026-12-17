@@ -38,16 +38,16 @@ CAVEDU Physical AI Playground — World Models 工作室（Meta V-JEPA 2 × NVID
 5. 觀察與調整：**物體遮擋後的恆常性保持**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**世界模型輔助策略評估與資料擴增**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Cosmos World Foundation Model Platform for Physical AI](https://arxiv.org/abs/2501.03575) — *NVIDIA · arXiv 2025*
 - [V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning](https://arxiv.org/abs/2506.09985) — *Assran et al. (Meta FAIR) · arXiv 2025*
 - [World Models](https://arxiv.org/abs/1803.10122) — *Ha & Schmidhuber · NeurIPS 2018*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[World Models 與 Physical AI 教學](https://blog.cavedu.com/?s=Cosmos)
-- 官方文件：[NVIDIA Cosmos World Foundation Models](https://www.nvidia.com/en-us/ai/cosmos/)
+- 原廠文件：[NVIDIA Cosmos World Foundation Models](https://www.nvidia.com/en-us/ai/cosmos/)
 - [NVIDIA Cosmos](https://github.com/nvidia-cosmos/cosmos-predict1)
 - [Meta FAIR V-JEPA 2](https://github.com/facebookresearch/vjepa2)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)

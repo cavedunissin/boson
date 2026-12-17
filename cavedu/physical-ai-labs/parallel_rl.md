@@ -35,11 +35,11 @@ CAVEDU Physical AI Playground — 256 隻小鴨 GPU 平行強化學習視覺牆�
 5. 觀察與調整：**移除姿態懲罰後的側滾作弊行為**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**獎勵權重平衡與健康 PPO 策略**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[Isaac Lab 平行強化學習教學](https://blog.cavedu.com/?s=Isaac+Lab)
-- 官方文件：[NVIDIA Isaac Lab Parallel RL](https://isaac-sim.github.io/IsaacLab/main/)
+- 原廠文件：[NVIDIA Isaac Lab Parallel RL](https://isaac-sim.github.io/IsaacLab/main/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
 
 ## 延伸閱讀：我還可以做什麼

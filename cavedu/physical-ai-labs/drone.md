@@ -31,15 +31,15 @@ CAVEDU Physical AI Playground — 無人機飛行實驗
 5. 觀察與調整：**施加擾動後的回復**，記錄參數變化前後的指標差異。
 6. 觀察與調整：**增益過高造成的震盪**，記錄參數變化前後的指標差異。
 
-## 代表論文與官方技術來源
+## 代表論文與原廠技術來源
 
 ### 代表論文（Key Papers）
 - [Multirotor Aerial Vehicles: Modeling, Estimation, and Control of Quadrotor](https://doi.org/10.1109/MRA.2012.2206474) — *Mahony, Kumar & Corke · IEEE RAM 2012*
 - [Minimum Snap Trajectory Generation and Control for Quadrotors](https://doi.org/10.1109/ICRA.2011.5980409) — *Mellinger & Kumar · ICRA 2011*
 
-### 延伸教材與官方文件
+### 延伸教材與原廠文件
 - CAVEDU 教學：[Isaac Sim 物理設定](https://blog.cavedu.com/2026/11/18/isaac-simready-physics-authoring/)
-- 官方文件：[Isaac Lab 機器人學習框架（延伸）](https://isaac-sim.github.io/IsaacLab/main/)
+- 原廠文件：[Isaac Lab 機器人學習框架（延伸）](https://isaac-sim.github.io/IsaacLab/main/)
 - [PX4 Autopilot Controller Diagrams](https://docs.px4.io/main/en/flight_stack/controller_diagrams.html)
 - [ArduPilot Copter Documentation](https://ardupilot.org/copter/)
 - [CAVEDU GitBook 完整教材庫](https://cavedu.gitbook.io/cavedu)
