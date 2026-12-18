@@ -20,6 +20,13 @@
 * 🧠 [AI 素養互動實驗室（36 Labs）](https://cavedunissin.github.io/cavedu-ai-literacy-playground/) — 看懂 AI、查證 AI、安全地用 AI：從機率與資料到生成式 AI、倫理與安全。
 * 🛠️ [Maker 創客互動實驗室（36 Labs＋24 個專題）](https://cavedunissin.github.io/cavedu-maker-playground/) — 設計、製造、產品與永續：3D 列印、雷切、機構、電子與專題實作。
 
+**彩蛋頁**（藏起來的，慢慢玩）：
+
+* 🦖 [Physical AI：RCX／NXT／EV3 三代主機彩蛋](https://cavedunissin.github.io/cavedu-physical-ai-playground/rcx-easter-egg.html)
+* 📚 [STEAM：DOMO 寫書心路歷程彩蛋](https://cavedunissin.github.io/cavedu-steam-playground/cavedu-domo.html)
+* ⏳ [AI 素養：阿吉的 AI 時間膠囊](https://cavedunissin.github.io/cavedu-ai-literacy-playground/time-capsule.html)
+* 🧰 [Maker：腦波弱老闆的工具牆](https://cavedunissin.github.io/cavedu-maker-playground/tool-wall.html)
+
 ---
 
 ### ⭐ 精選主打 Physical AI Labs
