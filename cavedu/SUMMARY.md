@@ -2,7 +2,7 @@
 
 * [CAVEDU教育團隊](README.md)
 * [🚀 Physical AI 互動實驗室（50 Labs）](physical-ai-labs/README.md)
-  * [🤖 機器人與控制（19 Labs）](physical-ai-labs/robotics.md)
+  * [🤖 機器人與控制（21 Labs）](physical-ai-labs/robotics.md)
     * [Interactive Lab #01：Physics & Collision](physical-ai-labs/lab01.md)
     * [機械手臂操作實驗](physical-ai-labs/arm.md)
     * [自主駕駛實驗](physical-ai-labs/drive.md)
@@ -32,7 +32,7 @@
     * [OpenFOAM 工程案例與 AI 工具鏈](physical-ai-labs/engineering.md)
     * [WebGPU 三維熱傳](physical-ai-labs/thermal3d.md)
     * [Photo-to-CFD 照片到虛擬風洞](physical-ai-labs/photo.md)
-  * [🧠 感知與學習（10 Labs）](physical-ai-labs/perception-rl.md)
+  * [🧠 感知與學習（15 Labs）](physical-ai-labs/perception-rl.md)
     * [SLAM 建圖探索](physical-ai-labs/slam.md)
     * [機器人學習競技場](physical-ai-labs/learn.md)
     * [合成資料工廠](physical-ai-labs/data.md)
