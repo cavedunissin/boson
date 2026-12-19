@@ -9,13 +9,13 @@
 ## 四大主題分類
 
 <table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody>
-<tr><td><strong>🤖 機器人與控制（19 Labs）</strong></td><td>SO-101、XLeRobot 第一人稱雙臂、Pollen MicroDuck、Unitree Go2、Allegro 靈巧手、人形機器人與工業機械臂。</td><td><a href="robotics.md">robotics.md</a></td></tr>
+<tr><td><strong>🤖 機器人與控制（21 Labs）</strong></td><td>SO-101、XLeRobot 第一人稱雙臂、Pollen MicroDuck、Unitree Go2、Allegro 靈巧手、人形機器人與工業機械臂。</td><td><a href="robotics.md">robotics.md</a></td></tr>
 <tr><td><strong>🌊 流體與熱傳 CFD（7 Labs）</strong></td><td>D2Q9 氣流模擬、廠房熱流數位孿生、空調配置、虛擬風洞、OpenFOAM、WebGPU 3D 熱傳與 Photo-to-CFD。</td><td><a href="cfd.md">cfd.md</a></td></tr>
-<tr><td><strong>🧠 感知與學習（10 Labs）</strong></td><td>Gemini Robotics、V-JEPA 2 × NVIDIA Cosmos 世界模型、256 隻小鴨 GPU 平行 RL、VLA、Skild S1 與 LeIsaac。</td><td><a href="perception-rl.md">perception-rl.md</a></td></tr>
+<tr><td><strong>🧠 感知與學習（15 Labs）</strong></td><td>Gemini Robotics、V-JEPA 2 × NVIDIA Cosmos 世界模型、256 隻小鴨 GPU 平行 RL、VLA、Skild S1 與 LeIsaac。</td><td><a href="perception-rl.md">perception-rl.md</a></td></tr>
 <tr><td><strong>🏭 模擬與多代理（5 Labs）</strong></td><td>文字生成模擬世界、NVIDIA 5-Step SimReady 資產管線、群體智慧避讓與 AI 智慧工廠。</td><td><a href="simulation.md">simulation.md</a></td></tr>
 </tbody></table>
 
-## 🤖 機器人與控制（19 Labs）
+## 🤖 機器人與控制（21 Labs）
 
 | 實驗名稱（內嵌模擬器） | 簡介 |
 | --- | --- |
@@ -51,7 +51,7 @@
 | [WebGPU 三維熱傳](thermal3d.md) | 利用 WebGPU Compute Shader 加速 64×40×24 三維對流擴散計算與互動高度切片檢視。 |
 | [Photo-to-CFD 照片到虛擬風洞](photo.md) | 上傳照片擠出輪廓或匯入三維網格，投影至二維虛擬風洞並自動比較多角度尾流表現。 |
 
-## 🧠 感知與學習（10 Labs）
+## 🧠 感知與學習（15 Labs）
 
 | 實驗名稱（內嵌模擬器） | 簡介 |
 | --- | --- |
