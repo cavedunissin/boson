@@ -54,7 +54,7 @@ CAVEDU Physical AI Playground — 自主駕駛實驗
 | `多代理協作` | [群體智慧多代理避讓](fleet.md) | 延伸到 AI 智慧工廠排程，比較多機台動態派工與交通壅塞控制。 |
 | `物理世界模型` | [World Models (V-JEPA 2 × Cosmos)](world_models.md) | 拖放障礙物測試 3 條平行宇宙後，到 Gemini Robotics 展示廳看多機規劃。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

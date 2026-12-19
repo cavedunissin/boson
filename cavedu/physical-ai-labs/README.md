@@ -1,7 +1,7 @@
-# 🚀 Physical AI 互動實驗室（41 Labs）
+# 🚀 Physical AI 互動實驗室（50 Labs）
 
 {% hint style="success" %}
-**免安裝、打開瀏覽器就能動手做！** 本專區完整收錄 **41 個 CAVEDU Physical AI 互動實驗室**，涵蓋機器人控制、MediaPipe 手勢遙操作、流體熱傳 CFD、世界模型與平行強化學習。每一頁皆附有核心原理簡介、課堂觀察題、代表論文，並直接**內嵌對應的互動模擬器**。
+**免安裝、打開瀏覽器就能動手做！** 本專區完整收錄 **50 個 CAVEDU Physical AI 互動實驗室**，涵蓋機器人控制、MediaPipe 手勢遙操作、流體熱傳 CFD、世界模型與平行強化學習。每一頁皆附有核心原理簡介、課堂觀察題、代表論文，並直接**內嵌對應的互動模擬器**。
 
 - 🌐 [開啟全站 Playground 總覽頁 ↗](https://cavedunissin.github.io/cavedu-physical-ai-playground/)
 {% endhint %}

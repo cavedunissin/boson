@@ -54,7 +54,7 @@ CAVEDU Physical AI Playground — SLAM 建圖探索
 | `路徑追蹤` | [自主駕駛實驗](drive.md) | 比較純追蹤控制後，進階到 SLAM 建圖或 World Models 障礙閃避。 |
 | `幾何控制` | [3D 四軸無人機穿環競速](quadrotor.md) | 比較群體智慧多機避讓，或進階到 SLAM 建圖探索未知障礙空間。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

@@ -54,7 +54,7 @@ CAVEDU Physical AI Playground — 無人機飛行實驗
 | `虛實落差` | [Sim2Real 挑戰](gap.md) | 親眼驗證質量誤差後，前往 World Models 或 LeIsaac 體驗域隨機化。 |
 | `自主導航` | [SLAM 建圖探索](slam.md) | 取得環境地圖後，試試用群體智慧 (Fleet) 讓多台機器人同時避讓穿梭。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

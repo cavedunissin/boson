@@ -62,7 +62,7 @@ CAVEDU Physical AI Playground — World Models 工作室（Meta V-JEPA 2 × NVID
 | `平行強化學習` | [256 隻小鴨 GPU 平行 RL 牆](parallel_rl.md) | 到 Pollen MicroDuck 單機模擬器用鍵盤 WASD 親自測試抗干擾恢復！ |
 | `虛實落差` | [Sim2Real 挑戰](gap.md) | 親眼驗證質量誤差後，前往 World Models 或 LeIsaac 體驗域隨機化。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

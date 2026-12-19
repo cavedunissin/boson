@@ -52,7 +52,7 @@ CAVEDU Physical AI Playground — 256 隻小鴨 GPU 平行強化學習視覺牆�
 | `強化學習入門` | [機器人學習競技場 (Q-learning)](learn.md) | 見識過表格 Q-learning，接著到 256 隻小鴨 GPU 平行 RL 牆看規模化訓練！ |
 | `策略評估` | [LeRobot EnvHub × NVIDIA LeIsaac](leisaac.md) | 到 XLeRobot 第一人稱實驗室親自遙操作，或用 World Models 預演失敗案例。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

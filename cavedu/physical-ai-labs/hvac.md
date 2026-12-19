@@ -54,7 +54,7 @@ CAVEDU Physical AI Playground — 空調配置比較
 | `WebGPU 3D` | [WebGPU 三維熱傳模擬](thermal3d.md) | 對比二維廠房熱流與 Photo-to-CFD，體驗 GPU 平行數值計算威力。 |
 | `流體力學` | [CFD 氣流模擬](air.md) | 切換顯示「溫度純量」進入廠房熱流模式，或挑戰 Photo-to-CFD 照片虛擬風洞。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

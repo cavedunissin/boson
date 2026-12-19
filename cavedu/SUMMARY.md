@@ -1,7 +1,7 @@
 # Table of contents
 
 * [CAVEDU教育團隊](README.md)
-* [🚀 Physical AI 互動實驗室（41 Labs）](physical-ai-labs/README.md)
+* [🚀 Physical AI 互動實驗室（50 Labs）](physical-ai-labs/README.md)
   * [🤖 機器人與控制（19 Labs）](physical-ai-labs/robotics.md)
     * [Interactive Lab #01：Physics & Collision](physical-ai-labs/lab01.md)
     * [機械手臂操作實驗](physical-ai-labs/arm.md)

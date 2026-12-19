@@ -1,12 +1,12 @@
 # CAVEDU教育團隊
 
 {% hint style="success" %}
-### 🚀 全新主打專區：CAVEDU Physical AI 互動實驗室（41 個免安裝 3D 實驗）
+### 🚀 全新主打專區：CAVEDU Physical AI 互動實驗室（50 個免安裝 3D 實驗）
 
 零環境建置、瀏覽器即開即玩！每個實驗頁皆提供原理導讀、操作觀察題並**直接內嵌互動模擬器**（支援 SO-101、XLeRobot、MicroDuck、Unitree Go2、Gemini Robotics、V-JEPA 2 × Cosmos 世界模型、256 隻小鴨平行 RL 與 CFD 虛擬風洞）。
 
-* [🌟 進入 Physical AI 互動實驗室總覽（41 Labs）](physical-ai-labs/README.md)
-* [🤖 機器人與控制（19）](physical-ai-labs/robotics.md) ｜ [🌊 流體與熱傳 CFD（7）](physical-ai-labs/cfd.md) ｜ [🧠 感知與學習（10）](physical-ai-labs/perception-rl.md) ｜ [🏭 模擬與多代理（5）](physical-ai-labs/simulation.md)
+* [🌟 進入 Physical AI 互動實驗室總覽（50 Labs）](physical-ai-labs/README.md)
+* [🤖 機器人與控制（21）](physical-ai-labs/robotics.md) ｜ [🌊 流體與熱傳 CFD（7）](physical-ai-labs/cfd.md) ｜ [🧠 感知與學習（15）](physical-ai-labs/perception-rl.md) ｜ [🏭 模擬與多代理（5）](physical-ai-labs/simulation.md) ｜ 🏎️ 賽車＋RCX 彩蛋（2）
 * [🌐 直接開啟全螢幕 Playground 網站 ↗](https://cavedunissin.github.io/cavedu-physical-ai-playground/)
 {% endhint %}
 
@@ -15,7 +15,7 @@
 
 免安裝、瀏覽器即開即玩的四大 Playground，涵蓋機器人與具身智慧、科學探究、AI 素養與創客實作。
 
-* 🚀 [Physical AI 互動實驗室（41 Labs）](https://cavedunissin.github.io/cavedu-physical-ai-playground/) — 機器人控制、流體與熱傳 CFD、感知與學習、模擬與多代理的 3D 互動模擬實驗。
+* 🚀 [Physical AI 互動實驗室（50 Labs）](https://cavedunissin.github.io/cavedu-physical-ai-playground/) — 機器人控制、流體與熱傳 CFD、感知與學習、模擬與多代理的 3D 互動模擬實驗。
 * 🔬 [STEAM 互動科學實驗室（100 個實驗）](https://cavedunissin.github.io/cavedu-steam-playground/index.html) — 物理、化學、生物、地科、數學與工程設計的互動模擬，附學習單與教師指南。
 * 🧠 [AI 素養互動實驗室（36 Labs）](https://cavedunissin.github.io/cavedu-ai-literacy-playground/) — 看懂 AI、查證 AI、安全地用 AI：從機率與資料到生成式 AI、倫理與安全。
 * 🛠️ [Maker 創客互動實驗室（36 Labs＋24 個專題）](https://cavedunissin.github.io/cavedu-maker-playground/) — 設計、製造、產品與永續：3D 列印、雷切、機構、電子與專題實作。

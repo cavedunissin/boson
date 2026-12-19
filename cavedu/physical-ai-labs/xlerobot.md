@@ -43,7 +43,7 @@ CAVEDU Physical AI Playground — XLeRobot 第一人稱雙手 SO-101 居家互�
 | `示範採集` | [UMI 手持夾爪資料蒐集](umi.md) | 將採集到的示範資料帶入 Skild S1 In-Context Learning 或 LeIsaac 評估策略。 |
 | `雙臂協作` | [雙臂協作 (Bi-SO-101) 交接](bimanual.md) | 戴上第一人稱視角，用 MediaPipe 雙手同時遙操作 XLeRobot 完成居家任務。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

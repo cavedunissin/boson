@@ -1,7 +1,7 @@
 # 🤖 05｜實體 AI、邊緣運算與機器人
 
 {% hint style="success" %}
-從 Jetson Nano / Orin 硬體平台、貓咪盃與 BOSON 機構材料包出發，無縫銜接 **41 個瀏覽器免安裝 Physical AI 互動實驗室**（SO-101、XLeRobot、MicroDuck、Unitree Go2、Sim2Real 與 SimReady）。
+從 Jetson Nano / Orin 硬體平台、貓咪盃與 BOSON 機構材料包出發，無縫銜接 **50 個瀏覽器免安裝 Physical AI 互動實驗室**（SO-101、XLeRobot、MicroDuck、Unitree Go2、Sim2Real 與 SimReady）。
 {% endhint %}
 
 ## 既有教材與硬體平台彙整
@@ -23,7 +23,7 @@
 | **工業手臂與資料採集** | [工業手臂工作室 UR10e/KUKA/FR3/ABB](../../physical-ai-labs/industrial_arms.md) ｜ [UMI 手持夾爪](../../physical-ai-labs/umi.md) | 跨構型工作空間與示範資料蒐集 |
 | **SimReady 與 Sim2Real** | [NVIDIA 5-Step SimReady 管線](../../physical-ai-labs/simready_pipeline.md) ｜ [Sim2Real 挑戰](../../physical-ai-labs/gap.md) | CoACD 凸分解、PBR 物理材質與物理擾動驗證 |
 
-* 👉 查看全部 41 個實驗：**[🚀 Physical AI 互動實驗室總覽](../../physical-ai-labs/README.md)**
+* 👉 查看全部 50 個實驗：**[🚀 Physical AI 互動實驗室總覽](../../physical-ai-labs/README.md)**
 
 ## CAVEDU Blog 專欄
 

@@ -52,7 +52,7 @@ CAVEDU Physical AI Playground — SimReady 資產工作室
 | `基礎物理` | [Interactive Lab #01：Physics & Collision](lab01.md) | 用 Rapier3D 與運動學夾爪測試不同摩擦係數下的方塊抓取與堆疊。 |
 | `工業與協作` | [工業手臂工作室 (UR10e/KUKA/FR3)](industrial_arms.md) | 匯入自己的物件到 NVIDIA 5-Step SimReady 管線，打造物理可抓取資產。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

@@ -14,4 +14,4 @@
 | **系統整合** | [嵌入式系統、開發板與物聯網](embedded-systems/README.md) → [行動應用與互動實驗](mobile-apps/README.md) | LinkIt 7697、Pico W、MCS Lite、BLE 手機連線、MediaPipe 遙操作 |
 | **AI 與機器人** | [人工智慧與生成式 AI](artificial-intelligence/README.md) → [實體 AI、邊緣運算與機器人](physical-ai-robotics/README.md) | Jetson、Gemini Robotics、VLA、World Models、SO-101、XLeRobot |
 
-* 🚀 想直接體驗免安裝瀏覽器 3D 模擬器？請前往 **[🚀 Physical AI 互動實驗室（41 Labs）](../physical-ai-labs/README.md)**。
+* 🚀 想直接體驗免安裝瀏覽器 3D 模擬器？請前往 **[🚀 Physical AI 互動實驗室（50 Labs）](../physical-ai-labs/README.md)**。
