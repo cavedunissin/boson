@@ -1,4 +1,4 @@
-# 🤖 機器人與控制（19 Labs）
+# 🤖 機器人與控制（21 Labs）
 
 {% hint style="info" %}
 SO-101、XLeRobot 第一人稱雙臂、Pollen MicroDuck、Unitree Go2、Allegro 靈巧手、人形機器人與工業機械臂。 點選下方任一實驗即可在 GitBook 內直接操作 3D 模擬器。
