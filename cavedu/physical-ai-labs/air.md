@@ -54,7 +54,7 @@ CAVEDU Physical AI Playground — CFD 氣流模擬
 | `風洞實驗` | [虛擬風洞尾流觀測](wind.md) | 拍一張物體照片丟進 Photo-to-CFD，立刻生成你的專屬虛擬風洞。 |
 | `影像轉 CFD` | [Photo-to-CFD 照片到虛擬風洞](photo.md) | 也可以挑戰 3D 資產的 NVIDIA 5-Step SimReady 管線，把模型變成機器人資產。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

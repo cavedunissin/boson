@@ -54,7 +54,7 @@ CAVEDU Physical AI Playground — 機器人學習競技場
 | `VLA 模型` | [VLA 視覺語言動作實驗室](vla.md) | 升級到 Gemini Robotics 具身展示廳，或體驗 Skild S1 少樣本 In-Context Learning。 |
 | `少樣本適應` | [Skild S1 少樣本 In-Context Learning](incontext.md) | 將情境示範與 UMI 手持採集、VLA 動作區塊結合，比較跨任務遷移能力。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

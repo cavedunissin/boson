@@ -54,7 +54,7 @@ CAVEDU Physical AI Playground — WebGPU 三維熱傳
 | `影像轉 CFD` | [Photo-to-CFD 照片到虛擬風洞](photo.md) | 也可以挑戰 3D 資產的 NVIDIA 5-Step SimReady 管線，把模型變成機器人資產。 |
 | `工程求解` | [OpenFOAM 工程案例與 AI 工具鏈](engineering.md) | 將 Reynolds 數估計參數套用到 D2Q9 虛擬風洞或 WebGPU 3D 熱傳驗證。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

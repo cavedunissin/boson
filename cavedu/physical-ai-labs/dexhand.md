@@ -54,7 +54,7 @@ CAVEDU Physical AI Playground — Wonik Allegro 原廠 16-DOF 靈巧手＋手勢
 | `手勢控制` | [MediaPipe 手勢遙操作](hand.md) | 直接用 Webcam 手勢操控 16-DOF Allegro 靈巧手或 XLeRobot 雙臂！ |
 | `開麥互動` | [4 機器人節拍派對 (SO-101/Go2/MicroDuck)](beat_party.md) | 點進單一機種專屬實驗室（SO-101 / MicroDuck / Go2 / Allegro）深入調參。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

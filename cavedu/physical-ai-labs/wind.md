@@ -54,7 +54,7 @@ CAVEDU Physical AI Playground — 虛擬風洞
 | `工程求解` | [OpenFOAM 工程案例與 AI 工具鏈](engineering.md) | 將 Reynolds 數估計參數套用到 D2Q9 虛擬風洞或 WebGPU 3D 熱傳驗證。 |
 | `流體力學` | [CFD 氣流模擬](air.md) | 切換顯示「溫度純量」進入廠房熱流模式，或挑戰 Photo-to-CFD 照片虛擬風洞。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

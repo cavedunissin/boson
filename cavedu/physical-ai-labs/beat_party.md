@@ -41,7 +41,7 @@ CAVEDU Physical AI Playground — SO-101 × Go2 × MicroDuck × Allegro 機器�
 | `四足機器人` | [Unitree Go2 步態與抗推擠](quadruped.md) | 到 Gemini Robotics 展示廳用自然語言指揮 Go2 繞過三角錐與低姿態穿越。 |
 | `第一人稱雙臂` | [XLeRobot 第一人稱雙手居家互動](xlerobot.md) | 了解背後的 LeRobot EnvHub × LeIsaac 策略評估與真機 WebSocket 串接。 |
 
-- 🌐 [回到 Physical AI 互動實驗室總覽（41 Labs）](README.md)
+- 🌐 [回到 Physical AI 互動實驗室總覽（50 Labs）](README.md)
 
 ## 🛒 實體硬體與課程套件（RobotKingdom 機器人王國）
 

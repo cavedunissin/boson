@@ -1,4 +1,4 @@
-# 🧠 感知與學習（10 Labs）
+# 🧠 感知與學習（15 Labs）
 
 {% hint style="info" %}
 Gemini Robotics、V-JEPA 2 × NVIDIA Cosmos 世界模型、256 隻小鴨 GPU 平行 RL、VLA、Skild S1 與 LeIsaac。 點選下方任一實驗即可在 GitBook 內直接操作 3D 模擬器。
