@@ -2,7 +2,7 @@
 
 * [CAVEDU教育團隊](README.md)
 * [🚀 Physical AI 互動實驗室（50 Labs）](physical-ai-labs/README.md)
-  * [🤖 機器人與控制（21 Labs）](physical-ai-labs/robotics.md)
+  * [🤖 機器人與控制（22 Labs）](physical-ai-labs/robotics.md)
     * [Interactive Lab #01：Physics & Collision](physical-ai-labs/lab01.md)
     * [機械手臂操作實驗](physical-ai-labs/arm.md)
     * [自主駕駛實驗](physical-ai-labs/drive.md)
@@ -13,6 +13,7 @@
     * [SO-101 MuJoCo 動力學](physical-ai-labs/so101.md)
     * [Interactive Lab #02：Soft Body 草莓抓取](physical-ai-labs/softgrasp.md)
     * [Pollen MicroDuck 原廠 3D 雙足模擬器](physical-ai-labs/microduck.md)
+    * [Microduck｜從行走策略到 Sim-to-Real](physical-ai-labs/microduck_sim2real.md)
     * [Unitree Go2 原廠 3D 步態與抗推擠實驗室](physical-ai-labs/quadruped.md)
     * [雙臂協作（Bi-SO-101 / ALOHA）物體交接](physical-ai-labs/bimanual.md)
     * [3D 四軸無人機風場抗干擾與穿環競速](physical-ai-labs/quadrotor.md)
